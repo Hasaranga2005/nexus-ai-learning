@@ -1,0 +1,41 @@
+{
+  "history": [
+    {
+      "topic": "\u0dc3\u0dd0\u0db8\u0dca\u0dc3\u0dd4\u0d82",
+      "score": 4,
+      "total": 10,
+      "percentage": 40,
+      "difficulty": "\u0db8\u0db0\u0dca\u200d\u0dba\u0db8",
+      "timestamp": "2026-04-21T09:48:02.541283"
+    },
+    {
+      "topic": "extraordinary",
+      "score": 2,
+      "total": 5,
+      "percentage": 40,
+      "difficulty": "medium",
+      "timestamp": "2026-04-23T13:50:32.618203"
+    },
+    {
+      "topic": "extraordinary",
+      "score": 2,
+      "total": 5,
+      "percentage": 40,
+      "difficulty": "medium",
+      "timestamp": "2026-04-23T13:51:24.512194"
+    },
+    {
+      "topic": "what did hitler fought for",
+      "score": 7,
+      "total": 21,
+      "percentage": 33,
+      "difficulty": "medium",
+      "timestamp": "2026-04-23T15:07:29.017859"
+    }
+  ],
+  "stats": {
+    "total_questions_answered": 41,
+    "total_correct": 15,
+    "average_score": 36.58536585365854
+  }
+}

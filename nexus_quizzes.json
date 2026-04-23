@@ -1,0 +1,33 @@
+{
+  "history": [
+    {
+      "topic": "network cabling",
+      "score": 1,
+      "total": 5,
+      "percentage": 20,
+      "difficulty": "medium",
+      "timestamp": "2026-04-20T08:36:44.091659"
+    },
+    {
+      "topic": "b2 fighter",
+      "score": 0,
+      "total": 10,
+      "percentage": 0,
+      "difficulty": "medium",
+      "timestamp": "2026-04-20T08:43:50.024155"
+    },
+    {
+      "topic": "wwe",
+      "score": 9,
+      "total": 10,
+      "percentage": 90,
+      "difficulty": "medium",
+      "timestamp": "2026-04-20T08:52:41.486041"
+    }
+  ],
+  "stats": {
+    "total_questions_answered": 25,
+    "total_correct": 10,
+    "average_score": 40.0
+  }
+}

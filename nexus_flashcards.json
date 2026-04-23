@@ -1,0 +1,125 @@
+{
+  "AI": {
+    "topic": "AI",
+    "explanations": [
+      {
+        "explanation": "AI, or Artificial Intelligence, is a type of computer program that can think and learn like a human. It can understand and do tasks on its own, like recognizing pictures or answering questions, by using special codes and lots of data. This helps AI systems make decisions and get better at what they do, just like how we learn new things and get better with practice.",
+        "added_at": "2026-04-18T10:46:37.402173",
+        "reviewed_count": 0
+      }
+    ],
+    "created_at": "2026-04-18T10:46:37.402159",
+    "review_count": 2,
+    "next_review": "2026-04-21T21:07:52.306902",
+    "easiness_factor": 2.4,
+    "interval": 2,
+    "last_reviewed": "2026-04-19T21:07:52.306918"
+  },
+  "B2 fighter": {
+    "topic": "B2 fighter",
+    "explanations": [
+      {
+        "explanation": "A B2 fighter, also known as a B-2 Spirit, is a special kind of airplane used by the military. It's a stealth bomber, which means it's designed to fly quietly and avoid being seen by enemies, making it very hard to detect. The B2 fighter is used to carry and drop bombs on targets, and it's one of the most advanced and secret airplanes in the world.",
+        "added_at": "2026-04-18T10:48:25.430991",
+        "reviewed_count": 0
+      }
+    ],
+    "created_at": "2026-04-18T10:48:25.430977",
+    "review_count": 1,
+    "next_review": "2026-04-20T10:53:16.664706",
+    "easiness_factor": 2.6,
+    "interval": 2,
+    "last_reviewed": "2026-04-18T10:53:16.664728"
+  },
+  "WWE": {
+    "topic": "WWE",
+    "explanations": [
+      {
+        "explanation": "WWE, or World Wrestling Entertainment, is a company that puts on shows with fake fights, called wrestling matches. The wrestlers, who are like athletes and actors, perform exciting moves and tell stories to entertain the audience. It's a mix of sports and entertainment, with a lot of action, drama, and fun, shown on TV and at live events.",
+        "added_at": "2026-04-18T10:53:04.913198",
+        "reviewed_count": 0
+      }
+    ],
+    "created_at": "2026-04-18T10:53:04.913184",
+    "review_count": 1,
+    "next_review": "2026-04-19T10:53:11.728577",
+    "easiness_factor": 2.3,
+    "interval": 1,
+    "last_reviewed": "2026-04-18T10:53:11.728591"
+  },
+  "Network cabling": {
+    "topic": "Network cabling",
+    "explanations": [
+      {
+        "explanation": "Network cabling refers to the physical infrastructure that connects devices within a local area network (LAN) or wide area network (WAN), enabling data transmission between them. It involves the installation of cables, such as twisted-pair cables (e.g., Cat5e, Cat6) or fiber optic cables, to create a reliable and high-speed network. The cabling system consists of horizontal cabling, which connects devices to a central hub or switch, and backbone cabling, which interconnects hubs or switches between buildings or floors. Proper network cabling is crucial for ensuring signal integrity, minimizing electromagnetic interference (EMI), and supporting high-bandwidth applications. Additionally, network cabling must adhere to industry standards, such as those set by the Telecommunications Industry Association (TIA) and the International Organization for Standardization (ISO).",
+        "added_at": "2026-04-19T08:24:59.076855",
+        "reviewed_count": 0
+      }
+    ],
+    "created_at": "2026-04-19T08:24:59.076835",
+    "review_count": 0,
+    "next_review": "2026-04-19T08:24:59.076848",
+    "easiness_factor": 2.5,
+    "interval": 1
+  },
+  "NVIDIA": {
+    "topic": "NVIDIA",
+    "explanations": [
+      {
+        "explanation": "NVIDIA is a company that makes special computer parts called graphics cards. These cards help computers show pictures and videos clearly and quickly, which is important for things like playing games and watching movies. Think of NVIDIA like a helper that makes your computer's graphics look better and work faster.",
+        "added_at": "2026-04-19T10:06:31.763896",
+        "reviewed_count": 0
+      }
+    ],
+    "created_at": "2026-04-19T10:06:31.763884",
+    "review_count": 0,
+    "next_review": "2026-04-19T10:06:31.763891",
+    "easiness_factor": 2.5,
+    "interval": 1
+  },
+  "Examination": {
+    "topic": "Examination",
+    "explanations": [
+      {
+        "explanation": "An examination is a formal assessment of a student's knowledge, skills, and understanding in a particular subject or field, typically conducted at the end of a course or academic term. It involves a series of questions, problems, or tasks that require the student to demonstrate their mastery of the subject matter, often under timed conditions. The examination process typically involves a proctor or invigilator who administers the test, ensures that students adhere to the rules, and maintains a secure and fair environment. The student's performance is then evaluated based on their responses, and a grade or score is assigned, which may contribute to their overall academic record. The purpose of an examination is to measure a student's learning outcomes, identify areas for improvement, and provide a benchmark for academic progress.",
+        "added_at": "2026-04-19T10:25:10.012108",
+        "reviewed_count": 0
+      }
+    ],
+    "created_at": "2026-04-19T10:25:10.012095",
+    "review_count": 0,
+    "next_review": "2026-04-19T10:25:10.012103",
+    "easiness_factor": 2.5,
+    "interval": 1
+  },
+  "star": {
+    "topic": "star",
+    "explanations": [
+      {
+        "explanation": "A star is a big ball of hot, glowing gas in space. It is like a huge fire that shines very brightly, and we can see its light from very far away. Stars are like huge suns, and they come in different sizes and colors, but they all shine in the sky at night.",
+        "added_at": "2026-04-19T10:30:21.539338",
+        "reviewed_count": 0
+      }
+    ],
+    "created_at": "2026-04-19T10:30:21.539325",
+    "review_count": 0,
+    "next_review": "2026-04-19T10:30:21.539332",
+    "easiness_factor": 2.5,
+    "interval": 1
+  },
+  "World war 1": {
+    "topic": "World war 1",
+    "explanations": [
+      {
+        "explanation": "World War 1 was a big fight between many countries from 1914 to 1918. It started when a leader named Archduke Franz Ferdinand was killed, and soon many countries like Germany, France, and Britain were fighting each other. The war was very bloody and many people died, but eventually the countries like France, Britain, and America won, and Germany lost.",
+        "added_at": "2026-04-20T07:50:40.557525",
+        "reviewed_count": 0
+      }
+    ],
+    "created_at": "2026-04-20T07:50:40.557513",
+    "review_count": 0,
+    "next_review": "2026-04-20T07:50:40.557521",
+    "easiness_factor": 2.5,
+    "interval": 1
+  }
+}

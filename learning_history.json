@@ -1,0 +1,25 @@
+{
+  "all": [
+    {
+      "topic": "shutdown",
+      "timestamp": "2026-04-11T11:17:45.453990"
+    },
+    {
+      "topic": "shutdown",
+      "timestamp": "2026-04-11T11:17:55.468989"
+    },
+    {
+      "topic": "maestar",
+      "timestamp": "2026-04-11T11:18:19.949207"
+    },
+    {
+      "topic": "valyrian",
+      "timestamp": "2026-04-11T11:20:14.150203"
+    },
+    {
+      "topic": "shutdown",
+      "timestamp": "2026-04-11T11:23:00.821638"
+    }
+  ],
+  "last_7_days": []
+}

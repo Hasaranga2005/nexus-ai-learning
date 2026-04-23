@@ -1,0 +1,40 @@
+{
+  "daily": {
+    "2026-04-16": 4,
+    "2026-04-18": 7,
+    "2026-04-19": 7,
+    "2026-04-20": 3
+  },
+  "topics_by_day": {
+    "2026-04-16": [
+      "SUBJECTIVE",
+      "love",
+      "love",
+      "love"
+    ],
+    "2026-04-18": [
+      "AI",
+      "B3",
+      "B2",
+      "B2 fighter",
+      "WWE",
+      "AI",
+      "WWE"
+    ],
+    "2026-04-19": [
+      "Network cabling",
+      "NVIDIA",
+      "Examination",
+      "star",
+      "export",
+      "Resume",
+      "wooo hoo"
+    ],
+    "2026-04-20": [
+      "World war 1",
+      "BIOLOGY",
+      "ANY"
+    ]
+  },
+  "total_learning_time": 0
+}

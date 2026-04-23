@@ -1,0 +1,35 @@
+{
+  "daily": {
+    "2026-04-20": 1,
+    "2026-04-21": 3,
+    "2026-04-23": 15
+  },
+  "topics_by_day": {
+    "2026-04-20": [
+      "Biology"
+    ],
+    "2026-04-21": [
+      "Samsung",
+      "Ultimate",
+      "Amplifier"
+    ],
+    "2026-04-23": [
+      "Memory",
+      "Life",
+      "Exam",
+      "Streak",
+      "Bandwidth",
+      "Extraordinary",
+      "TEACH",
+      "excavation",
+      "Instantly",
+      "Structure",
+      "Network",
+      "Network",
+      "Conjunction",
+      "What did hitler fought for",
+      "What did hitler fought for"
+    ]
+  },
+  "total_learning_time": 0
+}
