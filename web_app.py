@@ -22,67 +22,40 @@ load_dotenv()
 app = Flask(__name__)
 app.secret_key = os.urandom(24)
 
-API_KEY = os.getenv("GROQ_API_KEY")
-MEMORY_FILE = "nexus_memory.json"
-USER_DATA_FILE = "nexus_user_data.json"
-FLASHCARD_FILE = "nexus_flashcards.json"
-QUIZ_FILE = "nexus_quizzes.json"
-BOOKMARKS_FILE = "nexus_bookmarks.json"
-LEARNING_STATS_FILE = "nexus_learning_stats.json"
+# ============ FOR RENDER DEPLOYMENT ============
+BASE_DIR = '/tmp' if os.environ.get('RENDER') else '.'
+MEMORY_FILE = os.path.join(BASE_DIR, "nexus_memory.json")
+USER_DATA_FILE = os.path.join(BASE_DIR, "nexus_user_data.json")
+FLASHCARD_FILE = os.path.join(BASE_DIR, "nexus_flashcards.json")
+QUIZ_FILE = os.path.join(BASE_DIR, "nexus_quizzes.json")
+BOOKMARKS_FILE = os.path.join(BASE_DIR, "nexus_bookmarks.json")
+LEARNING_STATS_FILE = os.path.join(BASE_DIR, "nexus_learning_stats.json")
+TRANSLATION_CACHE_FILE = os.path.join(BASE_DIR, "translation_cache.json")
+QUIZ_CACHE_FILE = os.path.join(BASE_DIR, "quiz_cache.json")
 
-# ============ MULTI-API KEY ROTATION SYSTEM ============
-import os
+# ============ OPENROUTER SETUP (FREE FOREVER) ============
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
-# ============ MULTI-API KEY ROTATION SYSTEM ============
-# Read API keys from environment variables (set on Render.com)
-API_KEYS = []
+if not OPENROUTER_API_KEY:
+    print("⚠️ WARNING: No OPENROUTER_API_KEY found!")
+    print("Get one from: https://openrouter.ai/keys")
+    OPENROUTER_API_KEY = "dummy"
 
-# Try to get multiple keys from environment (GROQ_API_KEY_1, GROQ_API_KEY_2, etc.)
-for i in range(1, 11):  # For up to 10 keys
-    key = os.getenv(f"GROQ_API_KEY_{i}")
-    if key:
-        API_KEYS.append(key)
+client = OpenAI(
+    api_key=OPENROUTER_API_KEY,
+    base_url="https://openrouter.ai/api/v1",
+    default_headers={
+        "HTTP-Referer": "https://render.com",
+        "X-Title": "Nexus AI Learning Platform",
+    },
+)
 
-# Also check for single key (GROQ_API_KEY)
-single_key = os.getenv("GROQ_API_KEY")
-if single_key:
-    API_KEYS.append(single_key)
+MODEL_NAME = "nousresearch/hermes-3-llama-3.1-405b:free"
 
-# If still no keys, show error
-if not API_KEYS:
-    print("⚠️ WARNING: No API keys found! Set GROQ_API_KEY_1, GROQ_API_KEY_2, etc. in environment")
-    API_KEYS = []  # Will fail gracefully
-
-print(f"✅ Loaded {len(API_KEYS)} Groq API keys from environment")
-
-clients = []
-for key in API_KEYS:
-    clients.append(OpenAI(api_key=key, base_url="https://api.groq.com/openai/v1"))
-
-current_key_index = 0
-
-def get_next_client():
-    global current_key_index
-    if not clients:
-        raise Exception("No API keys available!")
-    client = clients[current_key_index]
-    current_key_index = (current_key_index + 1) % len(clients)
-    return client
+print(f"✅ OpenRouter configured with {MODEL_NAME}")
 
 def call_with_rotation(prompt_func, *args, **kwargs):
-    for attempt in range(len(clients)):
-        try:
-            client = get_next_client()
-            return prompt_func(client, *args, **kwargs)
-        except Exception as e:
-            if "rate_limit" in str(e) or "429" in str(e):
-                print(f"Rate limit hit on key {current_key_index}, trying next key...")
-                continue
-            raise e
-    raise Exception("All API keys exhausted")
-
-client = get_next_client()
-TRANSLATION_CACHE_FILE = "translation_cache.json"
+    return prompt_func(client, *args, **kwargs)
 
 def load_translation_cache():
     return load_json(TRANSLATION_CACHE_FILE, {})
@@ -109,16 +82,14 @@ def save_cached_translation(text, target_language, translation):
 import hashlib
 
 def get_device_files(device_id):
-    """Get user-specific file paths based on device ID"""
-    # Create a safe filename from device ID
     safe_id = hashlib.md5(device_id.encode()).hexdigest()[:16]
     return {
-        'memory': f"nexus_memory_{safe_id}.json",
-        'flashcards': f"nexus_flashcards_{safe_id}.json",
-        'quizzes': f"nexus_quizzes_{safe_id}.json",
-        'bookmarks': f"nexus_bookmarks_{safe_id}.json",
-        'learning_stats': f"nexus_learning_stats_{safe_id}.json",
-        'user_data': f"nexus_user_data_{safe_id}.json"
+        'memory': os.path.join(BASE_DIR, f"nexus_memory_{safe_id}.json"),
+        'flashcards': os.path.join(BASE_DIR, f"nexus_flashcards_{safe_id}.json"),
+        'quizzes': os.path.join(BASE_DIR, f"nexus_quizzes_{safe_id}.json"),
+        'bookmarks': os.path.join(BASE_DIR, f"nexus_bookmarks_{safe_id}.json"),
+        'learning_stats': os.path.join(BASE_DIR, f"nexus_learning_stats_{safe_id}.json"),
+        'user_data': os.path.join(BASE_DIR, f"nexus_user_data_{safe_id}.json")
     }
 
 # Global variable for current device (will be set per request)
@@ -165,7 +136,7 @@ def translate_single_text(text, target_language):
         Do NOT output English letters. Do NOT output Sinhala."""
     
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model=MODEL_NAME,
         messages=[
             {"role": "system", "content": f"""You are a professional translator. Translate the following text to {lang_name}.
 
@@ -194,7 +165,7 @@ RULES:
             print(f"WARNING: Translation may be incorrect for Sinhala. Retrying...")
             # Retry with stronger instruction
             response2 = client.chat.completions.create(
-                model="llama-3.1-8b-instant",
+                model=MODEL_NAME,
                 messages=[
                     {"role": "system", "content": f"Translate to Sinhala. Use ONLY Sinhala script (සිංහල). Example: 'Hello' = 'ආයුබෝවන්'. Return ONLY Sinhala text."},
                     {"role": "user", "content": text}
@@ -2477,7 +2448,7 @@ def explain():
                 "questions": f"Create 3 practice questions about '{topic}'."
             }
             response = client.chat.completions.create(
-                model="llama-3.1-8b-instant",
+                model=MODEL_NAME,
                 messages=[
                     {"role": "system", "content": f"{persona_config[persona]} {difficulty_config[difficulty]['system']}"},
                     {"role": "user", "content": prompts[prompt_type]}
@@ -2516,7 +2487,7 @@ def translate():
     target = data.get('target_language', 'spanish')
     lang_map = {'spanish':'Spanish','french':'French','german':'German','mandarin':'Mandarin','japanese':'Japanese','korean':'Korean','hindi':'Hindi','arabic':'Arabic','tamil':'Tamil','sinhala':'Sinhala'}
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model=MODEL_NAME,
         messages=[{"role": "system", "content": f"Translate to {lang_map.get(target,'Spanish')}. Only return translation."}, {"role": "user", "content": text}],
         temperature=0.3,
         max_tokens=400
@@ -2650,7 +2621,7 @@ def generate_quiz():
     data = request.json
     topic = data.get('topic', 'python')
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model=MODEL_NAME,
         messages=[{"role": "system", "content": "Create a 3-question multiple choice quiz. Return JSON: {\"questions\": [{\"question\": \"\", \"options\": [], \"correct\": \"\"}]}"}, {"role": "user", "content": f"Quiz on {topic}"}],
         temperature=0.7,
         max_tokens=400
@@ -2734,7 +2705,7 @@ def translate_flashcard():
     }
     
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model=MODEL_NAME,
         messages=[
             {"role": "system", "content": f"Translate the following text to {lang_map.get(target, 'Spanish')}. Keep the meaning and tone. Only return the translated text, nothing else."},
             {"role": "user", "content": text}
@@ -2781,7 +2752,7 @@ def generate_advanced_quiz():
     def make_api_call(messages, temp=0.3, max_tok=2000):
         def do_call(cli):
             return cli.chat.completions.create(
-                model="llama-3.1-8b-instant",
+                model=MODEL_NAME,
                 messages=messages,
                 temperature=temp,
                 max_tokens=max_tok
@@ -3051,45 +3022,6 @@ def get_quiz_history():
             'average_score': 0
         })
     })
-def translate_single_text(text, target_language):
-    """Helper function to translate text with caching - IMPROVED"""
-    # Check cache first
-    cached = get_cached_translation(text, target_language)
-    if cached:
-        return cached
-    
-    lang_map = {
-        'spanish': 'Spanish', 'french': 'French', 'german': 'German',
-        'mandarin': 'Mandarin Chinese', 'japanese': 'Japanese', 'korean': 'Korean',
-        'hindi': 'Hindi', 'arabic': 'Arabic', 'russian': 'Russian',
-        'portuguese': 'Portuguese', 'italian': 'Italian', 'tamil': 'Tamil',
-        'sinhala': 'Sinhala', 'english': 'English'
-    }
-    
-    lang_name = lang_map.get(target_language.lower(), 'Spanish')
-    
-    # Strong script instruction
-    script_instruction = ""
-    if target_language == 'sinhala':
-        script_instruction = "Use Sinhala script (සිංහල). Do NOT use English or Tamil."
-    elif target_language == 'tamil':
-        script_instruction = "Use Tamil script (தமிழ்). Do NOT use English or Sinhala."
-    
-    response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
-        messages=[
-            {"role": "system", "content": f"You are a translator. Translate to {lang_name}. {script_instruction} Only return translation, nothing else."},
-            {"role": "user", "content": text}
-        ],
-        temperature=0.2,
-        max_tokens=800
-    )
-    
-    translated_text = response.choices[0].message.content
-    
-    save_cached_translation(text, target_language, translated_text)
-    
-    return translated_text
 
 @app.route('/translate_quiz_fast', methods=['POST'])
 def translate_quiz_fast():
@@ -3119,7 +3051,7 @@ def translate_quiz_fast():
     combined_text = "\n".join(all_content)
     
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model=MODEL_NAME,
         messages=[
             {"role": "system", "content": f"""You are a professional translator. Translate the following content to {lang_name}.
             
