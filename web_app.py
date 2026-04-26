@@ -50,7 +50,7 @@ client = OpenAI(
     },
 )
 
-MODEL_NAME = "nousresearch/hermes-3-llama-3.1-405b:free"
+MODEL_NAME = "google/gemini-2.0-flash-001"
 
 print(f"✅ OpenRouter configured with {MODEL_NAME}")
 
@@ -180,8 +180,6 @@ RULES:
         save_cached_translation(text, target_language, translated_text)
     
     return translated_text
-
-QUIZ_CACHE_FILE = "quiz_cache.json"
 
 def get_cached_quiz(topic, difficulty, count, language):
     cache = load_json(QUIZ_CACHE_FILE, {})

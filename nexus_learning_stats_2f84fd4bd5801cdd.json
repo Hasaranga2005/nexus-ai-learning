@@ -2,7 +2,9 @@
   "daily": {
     "2026-04-20": 1,
     "2026-04-21": 3,
-    "2026-04-23": 15
+    "2026-04-23": 15,
+    "2026-04-25": 1,
+    "2026-04-26": 8
   },
   "topics_by_day": {
     "2026-04-20": [
@@ -29,6 +31,19 @@
       "Conjunction",
       "What did hitler fought for",
       "What did hitler fought for"
+    ],
+    "2026-04-25": [
+      "Memory"
+    ],
+    "2026-04-26": [
+      "Samsung",
+      "Debugger",
+      "What is hallucinations",
+      "Explain quantum mechanics",
+      "whats watt",
+      "whats watt",
+      "what is known as a interconnection",
+      "Fashion designing"
     ]
   },
   "total_learning_time": 0

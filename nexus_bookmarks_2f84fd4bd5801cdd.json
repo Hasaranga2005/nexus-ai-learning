@@ -47,6 +47,38 @@
           ]
         },
         "timestamp": "2026-04-23T14:56:54.788253"
+      },
+      {
+        "topic": "Debugger",
+        "content": {
+          "analogy": "Okay, let's talk about what a debugger is using a memorable analogy!\n\nImagine you're a detective trying to solve a mystery.\n\n**The Analogy: The Debugger is Like a Detective's Toolkit**\n\n*   **The Problem (The Bug):**  The \"bug\" in your program is like a crime that's been committed.  Something went wrong, and your program isn't working as expected.\n\n*   **The Code (The Crime Scene):** Your computer code is like the crime scene. It's where the problem happened, and it holds clues.\n\n*   **The Debugger (The Detective's Toolkit):** The debugger is like a special toolkit that a detective uses to investigate the crime scene.\n\nWhat tools are in this toolkit? Here are some examples!\n\n*   **Stepping Stones:** It lets you walk through your code *one step at a time*.  Like replaying the events of a crime",
+          "explanation": "Okay, let's talk about a debugger!\n\nImagine you're building with LEGOs, and something goes wrong \u2013 your tower keeps falling over. A debugger is like a special tool that lets you stop the LEGO building process, look closely at each brick, and figure out exactly why it's not working.\n\nIn simple terms, a debugger is a tool programmers use to find and fix problems (bugs) in their code. It lets them run the code step-by-step, examine what's happening, and pinpoint where things go wrong.\n",
+          "from_memory": false,
+          "questions": "Okay, let's learn about Debuggers and then I'll give you 3 practice questions.\n\n**What is a Debugger? (Imagine you're teaching a friend)**\n\nImagine you're building with LEGOs. You follow the instructions, but something goes wrong! The tower is wobbly, or the car won't roll. A debugger is like having special tools and a magnifying glass that helps you find exactly where you made a mistake in your LEGO building.\n\nIn the world of computer programming, a debugger is a tool that helps you find and fix errors (called \"bugs\") in your code.\n\n**Why do we need a Debugger?**\n\n*   **See what's happening:** It lets you run your code step-by-step and see what the computer is doing at each moment.\n*   **Find the Problem:** You can check the values of variables (like numbers or text) while the code is running. This helps you",
+          "related": [
+            "amplifier",
+            "what did hitler fought for",
+            "samsung",
+            "ultimate"
+          ]
+        },
+        "timestamp": "2026-04-26T11:55:22.375382"
+      },
+      {
+        "topic": "Fashion designing ",
+        "content": {
+          "analogy": "Alright, let's craft a memorable analogy for fashion designing, something that goes beyond just \"drawing clothes.\"\n\n**The Analogy: Fashion Designing is like Orchestrating a Symphony of Wearable Art.**\n\nHere's a breakdown of why this analogy works and its different layers:\n\n**1. The Core Idea: Orchestration & Harmony**\n\n*   **Orchestration:** A conductor doesn't just write individual notes; they arrange and coordinate different instruments (sections of the orchestra) to create a cohesive and powerful whole.\n*   **Harmony:**  The notes (individual elements) must work together to create a pleasing and memorable sound.\n\n**2. Mapping the Analogy:**\n\n*   **The Conductor = The Fashion Designer:**\n    *   The designer is the visionary, the leader. They conceive the overall aesthetic and direction of the collection (the symphony).\n    *   They must understand the capabilities of each \"instrument\" (fabric, silhouette, embellishment) and how to blend them effectively.\n*   **The Instruments = The Elements of Design:**\n    *   **Fabric:**  Like the strings, the fabric provides the foundational texture and feel.  Silk might be the violins (smooth, elegant), denim the cellos (grounded, robust), chiffon the flutes (light, airy).  The designer chooses fabrics to evoke specific moods and movements.\n    *   **Silhouette:** The overall shape of the garment is",
+          "explanation": "Okay, let's break down what fashion designing is all about.\n\n**Fashion designing** is a multifaceted creative field centered on the conception and creation of clothing and accessories. A fashion designer blends artistic vision with technical skill to sketch designs, select materials, and oversee the construction of garments. The design process is deeply influenced by current trends, cultural context, and target market considerations, aiming to create aesthetically pleasing and functional apparel. Ultimately, fashion design is about translating ideas into tangible, wearable forms that express individual style and reflect the spirit of the times.\n",
+          "from_memory": false,
+          "questions": "Okay, let's craft three practice questions about fashion design, each focusing on a different key area of the field and increasing in complexity. I'll provide detailed explanations of the concepts involved and potential approaches to answering them.\n\n**Question 1: (Focus: Design Principles and Elements)**\n\n*Question:*\n\n\"Explain how the principles of *balance* and *proportion* can be applied to create a visually appealing silhouette in a garment. Provide specific examples of how a designer might manipulate these principles using design elements such as line, shape, and texture.\"\n\n*Explanation and Breakdown:*\n\nThis question aims to assess the candidate's understanding of fundamental design principles and their practical application. It requires them to go beyond simply defining the terms and demonstrate how they translate into tangible design choices.\n\n*   **Key Concepts:**\n    *   **Balance:**  Refers to the visual equilibrium of a garment. It can be symmetrical (equal distribution of visual weight on either side of a central axis), asymmetrical (unequal distribution, creating visual interest), or radial (elements radiating from a central point).\n    *   **Proportion:** Concerns the relationship of sizes and scales within a garment and between the garment and the wearer. It dictates how different parts of the design relate to each other in terms of size and dimension.\n    *   **Silhouette:** The overall shape or outline of a garment.\n    *   **Design Elements:** The basic building blocks of design, including:",
+          "related": [
+            "bandwidth",
+            "extraordinary",
+            "explain quantum mechanics",
+            "biology"
+          ]
+        },
+        "timestamp": "2026-04-26T12:09:00.293660"
       }
     ]
   }

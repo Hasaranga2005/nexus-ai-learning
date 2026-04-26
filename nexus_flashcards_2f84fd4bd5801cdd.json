@@ -103,5 +103,36 @@
     "next_review": "2026-04-23T15:05:40.559727",
     "easiness_factor": 2.5,
     "interval": 1
+  },
+  "Debugger": {
+    "topic": "Debugger",
+    "explanations": [
+      {
+        "explanation": "Okay, let's talk about a debugger!\n\nImagine you're building with LEGOs, and something goes wrong \u2013 your tower keeps falling over. A debugger is like a special tool that lets you stop the LEGO building process, look closely at each brick, and figure out exactly why it's not working.\n\nIn simple terms, a debugger is a tool programmers use to find and fix problems (bugs) in their code. It lets them run the code step-by-step, examine what's happening, and pinpoint where things go wrong.\n",
+        "added_at": "2026-04-26T11:55:20.321730",
+        "reviewed_count": 0
+      }
+    ],
+    "created_at": "2026-04-26T11:55:20.321719",
+    "review_count": 0,
+    "next_review": "2026-04-26T11:55:20.321726",
+    "easiness_factor": 2.5,
+    "interval": 1
+  },
+  "Fashion designing": {
+    "topic": "Fashion designing",
+    "explanations": [
+      {
+        "explanation": "Okay, let's break down what fashion designing is all about.\n\n**Fashion designing** is a multifaceted creative field centered on the conception and creation of clothing and accessories. A fashion designer blends artistic vision with technical skill to sketch designs, select materials, and oversee the construction of garments. The design process is deeply influenced by current trends, cultural context, and target market considerations, aiming to create aesthetically pleasing and functional apparel. Ultimately, fashion design is about translating ideas into tangible, wearable forms that express individual style and reflect the spirit of the times.\n",
+        "added_at": "2026-04-26T12:08:58.249182",
+        "reviewed_count": 0
+      }
+    ],
+    "created_at": "2026-04-26T12:08:58.249170",
+    "review_count": 1,
+    "next_review": "2026-04-28T12:09:17.536361",
+    "easiness_factor": 2.6,
+    "interval": 2,
+    "last_reviewed": "2026-04-26T12:09:17.536375"
   }
 }

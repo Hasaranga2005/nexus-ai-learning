@@ -1,5 +1,19 @@
-*.json
+# Environment variables (KEEP YOUR API KEY SECRET!)
 .env
+
+# Python cache
 __pycache__/
 *.pyc
-venv/
+*.pyo
+
+# Data files (user data stays local)
+*.json
+!requirements.txt
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

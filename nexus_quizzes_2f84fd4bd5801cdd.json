@@ -31,11 +31,27 @@
       "percentage": 33,
       "difficulty": "medium",
       "timestamp": "2026-04-23T15:07:29.017859"
+    },
+    {
+      "topic": "debugger",
+      "score": 6,
+      "total": 10,
+      "percentage": 60,
+      "difficulty": "medium",
+      "timestamp": "2026-04-26T11:59:08.630189"
+    },
+    {
+      "topic": "fashion designing",
+      "score": 2,
+      "total": 10,
+      "percentage": 20,
+      "difficulty": "hard",
+      "timestamp": "2026-04-26T12:11:04.017054"
     }
   ],
   "stats": {
-    "total_questions_answered": 41,
-    "total_correct": 15,
-    "average_score": 36.58536585365854
+    "total_questions_answered": 61,
+    "total_correct": 23,
+    "average_score": 37.704918032786885
   }
 }

@@ -1919,5 +1919,757 @@
         "explanation": "Hitler \u0dc3\u0dc4 Nazi \u0db4\u0d9a\u0dca\u0dc2\u0dba \u0dc0\u0dbb\u0dca\u0dc3\u0dd0\u0dba\u0dd2\u0dbd\u0dca \u0dc3\u0db8\u0d9c\u0db8 \u0dc3\u0dad\u0dca\u0d9a\u0dcf\u0dbb\u0dba \u0dba\u0ddd\u0da2\u0db1\u0dcf \u0d9a\u0dc5\u0dda \u0db1\u0dd2\u0daf\u0dc4\u0dc3\u0dca \u0db1\u0ddc\u0dc0\u0dd6 \u0db6\u0dc0 \u0db4\u0dca\u200d\u0dbb\u0d9a\u0dcf\u0dc1 \u0d9a\u0dc5 \u0d85\u0dad\u0dbb \u0d91\u0dba \u0da2\u0dbb\u0dca\u0db8\u0db1\u0dca \u0da2\u0db1\u0dad\u0dcf\u0dc0 \u0dc0\u0dd9\u0db1\u0dd4\u0dc0\u0dd9\u0db1\u0dca \u0daf\u0dd4\u0d9a \u0db4\u0dc5\u0d9a\u0dbb \u0d87\u0dad."
       }
     ]
+  },
+  "debugger_medium_10_english": {
+    "topic": "debugger",
+    "difficulty": "medium",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "question": "What is a 'watch expression' in a debugger?",
+        "options": [
+          "A regular expression used to find code patterns.",
+          "An expression whose value is continuously monitored during debugging.",
+          "A command to restart the debugging session.",
+          "A comment used to document code."
+        ],
+        "correct": 1,
+        "explanation": "A 'watch expression' allows you to monitor the value of a variable or expression as the program executes, making it easier to track changes and identify the source of errors."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which of the following is a common reason to use a debugger instead of just print statements for debugging?",
+        "options": [
+          "Debuggers are faster to set up.",
+          "Debuggers allow you to change the code while it's running.",
+          "Debuggers provide more control and insight into the program's state.",
+          "Print statements are not available in all programming languages."
+        ],
+        "correct": 2,
+        "explanation": "Debuggers offer features like breakpoints, stepping, and watch expressions, providing much finer-grained control and deeper insight into the program's state compared to simple print statements."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the purpose of 'conditional breakpoints'?",
+        "options": [
+          "To pause execution only when a specific condition is met.",
+          "To set breakpoints only in specific files.",
+          "To disable all breakpoints in the code.",
+          "To automatically remove breakpoints after they are hit once."
+        ],
+        "correct": 0,
+        "explanation": "Conditional breakpoints pause the program only when a specified condition (e.g., variable value, expression evaluation) is true, making them useful for debugging complex scenarios."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is a 'core dump' or 'crash dump' often used for in debugging?",
+        "options": [
+          "To store the source code of the program.",
+          "To analyze the state of the program at the moment of a crash.",
+          "To optimize the program's memory usage.",
+          "To automatically fix errors in the code."
+        ],
+        "correct": 1,
+        "explanation": "A core dump is a snapshot of a program's memory at the time of a crash. It allows developers to analyze the program's state and identify the cause of the crash using a debugger."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the primary purpose of a debugger in software development?",
+        "options": [
+          "To optimize code performance.",
+          "To identify and fix errors in code.",
+          "To automatically generate code documentation.",
+          "To compile source code into executable files."
+        ],
+        "correct": 1,
+        "explanation": "A debugger's main function is to help developers find and resolve bugs (errors) in their code by allowing them to step through the execution and inspect variables."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which debugger feature allows you to execute a program line by line?",
+        "options": [
+          "Breakpoint",
+          "Watch Expression",
+          "Step Over",
+          "Call Stack"
+        ],
+        "correct": 2,
+        "explanation": "The 'Step Over' feature allows you to execute the next line of code, stepping over function calls without entering them. 'Step Into' would enter the function call."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What information does a 'call stack' typically provide during debugging?",
+        "options": [
+          "A list of all variables in the current scope.",
+          "The sequence of function calls that led to the current point in the program.",
+          "The amount of memory currently being used by the program.",
+          "The CPU usage of the program."
+        ],
+        "correct": 1,
+        "explanation": "The call stack shows the hierarchy of function calls, allowing you to trace back the path of execution to understand how the program arrived at its current state."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "When debugging, what does 'stepping into' a function call mean?",
+        "options": [
+          "Executing the function call without tracing its execution.",
+          "Skipping the function call entirely.",
+          "Entering the function and executing its code line by line.",
+          "Replacing the function call with a breakpoint."
+        ],
+        "correct": 2,
+        "explanation": "'Stepping into' a function call allows you to trace the execution of the code within that function, line by line, to understand its behavior."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which of the following is NOT a typical debugging operation?",
+        "options": [
+          "Setting breakpoints",
+          "Inspecting variables",
+          "Code refactoring",
+          "Stepping through code"
+        ],
+        "correct": 2,
+        "explanation": "Code refactoring is the process of restructuring existing computer code\u2014changing the factoring\u2014without changing its external behavior. It is not directly part of the debugging process, although debugging might reveal the need for refactoring."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is a 'breakpoint' in the context of debugging?",
+        "options": [
+          "A line of code where the debugger will pause execution.",
+          "A variable that stores the current program state.",
+          "A function that handles exceptions.",
+          "A compiler optimization technique."
+        ],
+        "correct": 0,
+        "explanation": "A breakpoint is a marker set by the developer that tells the debugger to temporarily halt program execution at that specific line, allowing inspection of the program's state."
+      }
+    ]
+  },
+  "debugger_medium_10_sinhala": {
+    "topic": "debugger",
+    "difficulty": "medium",
+    "language": "Sinhala",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "question": "\u0d94\u0db6 \u0daf\u0ddd\u0dc2\u0dc4\u0dbb\u0dab\u0dba \u0dc3\u0db3\u0dc4\u0dcf \u0dc4\u0dd4\u0daf\u0dd9\u0d9a\u0dca \u0db8\u0dd4\u0daf\u0dca\u200d\u0dbb\u0dab \u0db4\u0dca\u200d\u0dbb\u0d9a\u0dcf\u0dc1 \u0db8\u0dad \u0dc0\u0dd2\u0dc1\u0dca\u0dc0\u0dcf\u0dc3\u0dba \u0dad\u0dd0\u0db6\u0dd3\u0db8\u0da7 \u0dc0\u0da9\u0dcf \u0daf\u0ddd\u0dc2\u0dc4\u0dbb\u0dab \u0dba\u0db1\u0dca\u0dad\u0dca\u200d\u0dbb\u0dba\u0d9a\u0dca \u0db7\u0dcf\u0dc0\u0dd2\u0dad\u0dcf \u0d9a\u0dc5 \u0dba\u0dd4\u0dad\u0dca\u0dad\u0dda \u0d9a\u0dc0\u0daf\u0dcf\u0daf?",
+        "options": [
+          "\u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1 \u0d89\u0dad\u0dcf \u0dc3\u0dbb\u0dbd \u0dc0\u0db1 \u0dc0\u0dd2\u0da7 \u0dc3\u0dc4 \u0d9a\u0dda\u0dad \u0db4\u0dda\u0dc5\u0dd2 \u0d9a\u0dd2\u0dc4\u0dd2\u0db4\u0dba\u0d9a\u0dca \u0db4\u0db8\u0dab\u0d9a\u0dca \u0d87\u0dad\u0dd2 \u0dc0\u0dd2\u0da7.",
+          "\u0d94\u0db6\u0da7 \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0dd3\u0db8\u0dda \u0d9c\u0db8\u0db1\u0dca \u0db8\u0d9c \u0dad\u0dda\u0dbb\u0dd4\u0db8\u0dca \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0da7 \u0dc3\u0dc4 \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad \u0dc0\u0dda\u0dbd\u0dcf\u0dc0\u0db1\u0dca\u0dc4\u0dd2 \u0dc0\u0dd2\u0da0\u0dbd\u0dca\u200d\u0dba\u0dba\u0db1\u0dca \u0db4\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dcf \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0d85\u0dc0\u0dc1\u0dca\u200d\u0dba \u0dc0\u0dd6 \u0dc0\u0dd2\u0da7.",
+          "\u0d94\u0db6\u0da7 \u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1\u0dda \u0d85\u0dc0\u0dc3\u0dcf\u0db1 \u0db4\u0dca\u200d\u0dbb\u0dad\u0dd2\u0daf\u0dcf\u0db1\u0dba \u0db4\u0db8\u0dab\u0d9a\u0dca \u0db4\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dcf \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0d85\u0dc0\u0dc1\u0dca\u200d\u0dba \u0dc0\u0dd6 \u0dc0\u0dd2\u0da7.",
+          "\u0d94\u0db6\u0da7 \u0daf\u0ddd\u0dc2\u0dba \u0d87\u0dad\u0dd2 \u0dc3\u0dca\u0dae\u0dcf\u0db1\u0dba \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad\u0dc0\u0db8 \u0dc4\u0db3\u0dd4\u0db1\u0dcf\u0d9c\u0dad \u0dc4\u0dd0\u0d9a\u0dd2 \u0db6\u0dc0\u0da7 \u0dc0\u0dd2\u0dc1\u0dca\u0dc0\u0dcf\u0dc3\u0dba\u0d9a\u0dca \u0d87\u0dad\u0dd2 \u0dc0\u0dd2\u0da7."
+        ],
+        "correct": 0,
+        "explanation": "Debuggers \u0db8\u0d9f\u0dd2\u0db1\u0dca print statements \u0dc0\u0dbd\u0da7 \u0dc0\u0da9\u0dcf \u0dc3\u0dd2\u0dba\u0dd4\u0db8\u0dca \u0db4\u0dcf\u0dbd\u0db1\u0dba\u0d9a\u0dca \u0dc3\u0dc4 \u0daf\u0dd8\u0dc1\u0dca\u200d\u0dba\u0dad\u0dcf\u0dc0\u0d9a\u0dca \u0dc3\u0db4\u0dba\u0dba\u0dd2. \u0d92\u0dc0\u0dcf \u0db8\u0d9f\u0dd2\u0db1\u0dca \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0dd3\u0db8 \u0dc0\u0dd2\u0dbb\u0dcf\u0db8 \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7, \u0d95\u0db1\u0dd1\u0db8 \u0d85\u0dc0\u0dc3\u0dca\u0dae\u0dcf\u0dc0\u0d9a \u0dc0\u0dd2\u0da0\u0dbd\u0dca\u200d\u0dba\u0dba\u0db1\u0dca \u0db4\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dcf \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0dc3\u0dc4 \u0d9a\u0dda\u0dad\u0dba \u0db4\u0dda\u0dc5\u0dd2\u0dba\u0dd9\u0db1\u0dca \u0db4\u0dda\u0dc5\u0dd2\u0dba\u0da7 \u0d9c\u0db8\u0db1\u0dca \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0d94\u0db6\u0da7 \u0dc4\u0dd0\u0d9a\u0dd2\u0dba\u0dcf\u0dc0 \u0dbd\u0dd0\u0db6\u0dda, \u0d91\u0dba \u0dc3\u0d82\u0d9a\u0dd3\u0dbb\u0dca\u0dab \u0daf\u0ddd\u0dc2 \u0db1\u0dd2\u0dbb\u0dcf\u0d9a\u0dbb\u0dab \u0d85\u0dc0\u0dc3\u0dca\u0dae\u0dcf \u0dc3\u0db3\u0dc4\u0dcf \u0d85\u0dad\u0dca\u200d\u0dba\u0dc0\u0dc1\u0dca\u200d\u0dba \u0dc0\u0dda."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0dc3\u0dcf\u0db8\u0dcf\u0db1\u0dca\u200d\u0dba\u0dba\u0dd9\u0db1\u0dca \u0da9\u0dd2\u0db6\u0d9c\u0dbb\u0dba\u0d9a\u0dd2\u0db1\u0dca \u0dc3\u0dd8\u0da2\u0dd4\u0dc0\u0db8 \u0dbd\u0db6\u0dcf\u0d9c\u0dad \u0db1\u0ddc\u0dc4\u0dd0\u0d9a\u0dd2 \u0dad\u0ddc\u0dbb\u0dad\u0dd4\u0dbb\u0dd4 \u0db8\u0ddc\u0db1\u0dc0\u0dcf\u0daf?",
+        "options": [
+          "\u0dc0\u0dd2\u0da0\u0dbd\u0dca\u200d\u0dba\u0dba\u0d9a \u0dc0\u0dad\u0dca\u0db8\u0db1\u0dca \u0d85\u0d9c\u0dba.",
+          "\u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1\u0dda \u0d87\u0db8\u0dad\u0dd4\u0db8\u0dca \u0dad\u0ddc\u0d9c\u0dba.",
+          "\u0dc0\u0dd2\u0dc1\u0dda\u0dc2\u0dd2\u0dad \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad\u0dba\u0d9a \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0dd3\u0db8\u0dda \u0d9a\u0dcf\u0dbd\u0dba.",
+          "\u0d9a\u0dda\u0dad\u0dba\u0d9a\u0dca \u0db4\u0dd2\u0da7\u0dd4\u0db4\u0dc3 \u0d87\u0dad\u0dd2 \u0d9a\u0dca\u200d\u0dbb\u0db8\u0dbd\u0dda\u0d9b\u0d9a\u0dba\u0dcf\u0d9c\u0dda \u0db8\u0dd4\u0dbd\u0dca \u0d85\u0db7\u0dd2\u0db4\u0dca\u200d\u0dbb\u0dcf\u0dba."
+        ],
+        "correct": 0,
+        "explanation": "Debug \u0d9a\u0dbb\u0db1\u0dca\u0db1\u0db1\u0dca \u0db8\u0d9f\u0dd2\u0db1\u0dca \u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1 \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0db1 \u0d86\u0d9a\u0dcf\u0dbb\u0dba \u0db4\u0dd2\u0dc5\u0dd2\u0db6\u0db3 \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad \u0daf\u0dad\u0dca\u0dad \u0dc3\u0db4\u0dba\u0dba\u0dd2, \u0db1\u0db8\u0dd4\u0dad\u0dca \u0d94\u0dc0\u0dd4\u0db1\u0dca\u0da7 \u0d9a\u0dca\u200d\u0dbb\u0db8\u0dbd\u0dda\u0d9b\u0d9a\u0dba\u0dcf\u0d9c\u0dda \u0d85\u0db7\u0dd2\u0db4\u0dca\u200d\u0dbb\u0dcf\u0dba\u0db1\u0dca \u0dc4\u0ddd \u0dad\u0dbb\u0dca\u0d9a\u0db1\u0dba \u0db1\u0dd2\u0d9c\u0db8\u0db1\u0dba \u0d9a\u0dc5 \u0db1\u0ddc\u0dc4\u0dd0\u0d9a. \u0d91\u0dba\u0da7 \u0db8\u0dcf\u0db1\u0dc0 \u0dc0\u0dd2\u0dc1\u0dca\u0dbd\u0dda\u0dc2\u0dab\u0dba\u0d9a\u0dca \u0d85\u0dc0\u0dc1\u0dca\u200d\u0dba \u0dc0\u0dda."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Debug \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda\u0daf\u0dd3 'call stack' \u0dba\u0db1\u0dd4 \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1\u0dda \u0db7\u0dcf\u0dc0\u0dd2\u0dad\u0dcf \u0dc0\u0db1 \u0dc3\u0dd2\u0dba\u0dbd\u0dd4 \u0dc0\u0dd2\u0da0\u0dbd\u0dca\u200d\u0dba\u0dba\u0db1\u0dca \u0dbd\u0dd0\u0dba\u0dd2\u0dc3\u0dca\u0dad\u0dd4\u0dc0\u0d9a\u0dd2.",
+          "\u0dc0\u0dad\u0dca\u0db8\u0db1\u0dca \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0dbd\u0d9a\u0dca\u0dc2\u0dca\u200d\u0dba\u0dba\u0da7 \u0db8\u0d9f \u0db4\u0dd1\u0daf\u0dd6 \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad \u0d87\u0db8\u0dad\u0dd4\u0db8\u0dca \u0d85\u0db1\u0dd4\u0d9a\u0dca\u200d\u0dbb\u0db8\u0dba.",
+          "\u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1\u0d9a\u0da7 \u0dc0\u0dd9\u0db1\u0dca \u0d9a\u0dbb \u0d87\u0dad\u0dd2 \u0db8\u0dad\u0d9a\u0dba\u0dda \u0db1\u0dd2\u0dbb\u0dd6\u0db4\u0dab\u0dba\u0d9a\u0dd2.",
+          "\u0dc3\u0dd2\u0dba\u0dbd\u0dd4\u0db8 \u0d86\u0daf\u0dcf\u0db1 \u0dc3\u0dc4 \u0db4\u0dca\u200d\u0dbb\u0dad\u0dd2\u0daf\u0dcf\u0db1 \u0db8\u0dd9\u0dc4\u0dd9\u0dba\u0dd4\u0db8\u0dca \u0dbd\u0ddc\u0d9c\u0dba\u0d9a\u0dd2."
+        ],
+        "correct": 0,
+        "explanation": "\u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0db8\u0dcf\u0dbb\u0dca\u0d9c\u0dba \u0dc3\u0ddc\u0dba\u0dcf \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0da7 \u0dc3\u0dc4 \u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1 \u0d91\u0dc4\u0dd2 \u0dc0\u0dbb\u0dca\u0dad\u0db8\u0dcf\u0db1 \u0dad\u0dad\u0dca\u0dc0\u0dba\u0da7 \u0db4\u0dd0\u0db8\u0dd2\u0dab\u0dd2 \u0d86\u0d9a\u0dcf\u0dbb\u0dba \u0dad\u0dda\u0dbb\u0dd4\u0db8\u0dca \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0da7 \u0d94\u0db6\u0da7 \u0d89\u0da9 \u0dc3\u0dbd\u0dc3\u0db8\u0dd2\u0db1\u0dca, \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad \u0d87\u0db8\u0dad\u0dd4\u0db8\u0dca\u0dc0\u0dbd \u0db0\u0dd6\u0dbb\u0dcf\u0dc0\u0dbd\u0dd2\u0dba \u0d87\u0db8\u0dad\u0dd4\u0db8\u0dca \u0dad\u0ddc\u0d9c\u0dba \u0db4\u0dd9\u0db1\u0dca\u0dc0\u0dba\u0dd2. \u0d9c\u0dd0\u0db9\u0dd4\u0dbb\u0dd4 \u0d9a\u0dcf\u0dc0\u0dd0\u0daf\u0dca\u0daf\u0dd6 \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad \u0dad\u0dd4\u0dc5 \u0dc3\u0dd2\u0daf\u0dd4\u0dc0\u0db1 \u0daf\u0ddd\u0dc2 \u0dad\u0dda\u0dbb\u0dd4\u0db8\u0dca \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0da7 \u0db8\u0dd9\u0dba \u0d89\u0dad\u0dcf \u0dc0\u0dd0\u0daf\u0d9c\u0dad\u0dca \u0dc0\u0dda."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0d94\u0db6 \u0dba\u0db8\u0dca \u0daf\u0ddd\u0dc2\u0dba\u0d9a\u0dca \u0dc4\u0da7\u0d9c\u0db1\u0dca\u0db1\u0dda \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad \u0d86\u0daf\u0dcf\u0db1 \u0d85\u0d9c\u0dba\u0d9a\u0dca \u0dbd\u0db6\u0dcf\u0daf\u0dd4\u0db1\u0dca \u0dc0\u0dd2\u0da7 \u0db4\u0db8\u0dab\u0d9a\u0dca \u0db6\u0dc0\u0da7 \u0dc3\u0dd0\u0d9a \u0d9a\u0dbb\u0dba\u0dd2. \u0db8\u0dd9\u0dba \u0dc0\u0dd2\u0db8\u0dbb\u0dca\u0dc1\u0db1\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0d94\u0db6\u0da7 \u0daf\u0ddd\u0dc2\u0dc4\u0dbb\u0dab \u0dba\u0db1\u0dca\u0dad\u0dca\u200d\u0dbb\u0dba\u0d9a\u0dca \u0d8b\u0db4\u0dba\u0ddd\u0d9c\u0dd3 \u0d9a\u0dbb\u0d9c\u0dad \u0dc4\u0dd0\u0d9a\u0dca\u0d9a\u0dda \u0d9a\u0dd9\u0dc3\u0dda\u0daf?",
+        "options": [
+          "\u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1 \u0d86\u0dbb\u0db8\u0dca\u0db7\u0dba\u0dda\u0daf\u0dd3\u0db8 \u0db6\u0dd2\u0db3\u0dd3\u0db8\u0dda \u0dbd\u0d9a\u0dca\u0dc2\u0dba\u0d9a\u0dca (breakpoint) \u0dc3\u0d9a\u0dc3\u0dcf \u0dc3\u0dd1\u0db8 \u0db4\u0dda\u0dc5\u0dd2\u0dba\u0d9a\u0dca\u0db8 \u0db4\u0dd2\u0dba\u0dc0\u0dbb\u0dd9\u0db1\u0dca \u0db4\u0dd2\u0dba\u0dc0\u0dbb \u0dc0\u0dd2\u0db8\u0dc3\u0dcf \u0db6\u0dbd\u0db1\u0dca\u0db1.",
+          "\u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad \u0d86\u0daf\u0dcf\u0db1 \u0d85\u0d9c\u0dba\u0d9a\u0dca \u0db4\u0dc0\u0dad\u0dd2\u0db1 \u0dc0\u0dd2\u0da7 \u0db4\u0db8\u0dab\u0d9a\u0dca \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0db1 \u0d9a\u0ddc\u0db1\u0dca\u0daf\u0dda\u0dc3\u0dd2 \u0dc3\u0dc4\u0dd2\u0dad \u0db6\u0dd2\u0db3\u0dd2 \u0dbd\u0d9a\u0dca\u0dc2\u0dba\u0d9a\u0dca \u0dc3\u0d9a\u0dc3\u0db1\u0dca\u0db1.",
+          "Debuger \u0d91\u0d9a\u0d9a\u0dca \u0db1\u0dd0\u0dad\u0dd4\u0dc0 program \u0d91\u0d9a run \u0d9a\u0dbb\u0dbd\u0dcf output \u0d91\u0d9a \u0db4\u0dbb\u0dd2\u0d9a\u0dca\u0dc2\u0dcf \u0d9a\u0dbb\u0db1\u0dca\u0db1.",
+          "\u0d9a\u0dda\u0dad\u0dba \u0db4\u0dd4\u0dbb\u0dcf \u0d85\u0dc4\u0db9\u0dd4 \u0dbd\u0dd9\u0dc3 \u0db6\u0dd2\u0db3\u0dd2 \u0dbd\u0d9a\u0dca\u0dc2\u0dca\u200d\u0dba \u0dc3\u0d9a\u0dc3\u0db1\u0dca\u0db1."
+        ],
+        "correct": 0,
+        "explanation": "\u0d9a\u0ddc\u0db1\u0dca\u0daf\u0dda\u0dc3\u0dd2 \u0dc3\u0dc4\u0dd2\u0dad \u0db6\u0dd2\u0db3\u0dd2 \u0dbd\u0d9a\u0dca\u0dc2\u0dca\u200d\u0dba\u0dba\u0db1\u0dca \u0db8\u0d9f\u0dd2\u0db1\u0dca \u0dba\u0db8\u0dca\u0d9a\u0dd2\u0dc3\u0dd2 \u0d9a\u0ddc\u0db1\u0dca\u0daf\u0dda\u0dc3\u0dd2\u0dba\u0d9a\u0dca \u0dc3\u0db4\u0dd4\u0dbb\u0dcf \u0d87\u0dad\u0dd2 \u0dc0\u0dd2\u0da7 \u0db4\u0db8\u0dab\u0d9a\u0dca \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0dd3\u0db8 \u0db1\u0dd0\u0dc0\u0dd0\u0dad\u0dca\u0dc0\u0dd3\u0db8\u0da7 \u0d94\u0db6\u0da7 \u0dc4\u0dd0\u0d9a\u0dd2\u0dba\u0dcf\u0dc0 \u0dbd\u0dd0\u0db6\u0dda (\u0db8\u0dd9\u0db8 \u0d85\u0dc0\u0dc3\u0dca\u0dae\u0dcf\u0dc0\u0dda\u0daf\u0dd3, \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad \u0d86\u0daf\u0dcf\u0db1 \u0d85\u0d9c\u0dba). \u0db8\u0dd9\u0dba \u0d85\u0db1\u0dc0\u0dc1\u0dca\u200d\u0dba \u0dbd\u0dd9\u0dc3 \u0db1\u0dd0\u0dc0\u0dd0\u0dad\u0dca\u0dc0\u0dd3\u0db8 \u0dc0\u0dc5\u0d9a\u0dca\u0dc0\u0db1 \u0d85\u0dad\u0dbb \u0d85\u0daf\u0dcf\u0dc5 \u0d9a\u0dda\u0dad \u0db8\u0dcf\u0dbb\u0dca\u0d9c\u0dba \u0d9a\u0dd9\u0dbb\u0dd9\u0dc4\u0dd2 \u0db1\u0dd2\u0daf\u0ddc\u0dc3\u0dca\u0d9a\u0dbb\u0dab \u0db4\u0dca\u200d\u0dbb\u0dba\u0dad\u0dca\u0db1\u0dba\u0db1\u0dca \u0dba\u0ddc\u0db8\u0dd4 \u0d9a\u0dbb\u0dba\u0dd2."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0dc0\u0dd0\u0da9\u0dd2\u0db4\u0dd4\u0dbb \u0da9\u0dd3\u0db6\u0d9c\u0dbb\u0dba\u0d9a\u0dca \u0db7\u0dcf\u0dc0\u0dd2\u0dad\u0dcf \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0d87\u0dad\u0dd2 \u0dc0\u0dd2\u0dba \u0dc4\u0dd0\u0d9a\u0dd2 \u0d85\u0dc0\u0dcf\u0dc3\u0dd2\u0dba \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0d91\u0dba \u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1 \u0dc0\u0dda\u0d9c\u0dba\u0dd9\u0db1\u0dca \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0d8b\u0db4\u0d9a\u0dcf\u0dbb\u0dd3 \u0dc0\u0dd2\u0dba \u0dc4\u0dd0\u0d9a.",
+          "\u0d91\u0dba \u0d9a\u0dda\u0dad\u0dba\u0dda \u0db4\u0dc0\u0dad\u0dd2\u0db1 \u0daf\u0ddd\u0dc2 \u0dc3\u0dd0\u0d9f\u0dc0\u0dd2\u0dba \u0dc4\u0dd0\u0d9a.",
+          "\u0db8\u0dd9\u0dba \u0d8b\u0db4\u0d9a\u0dcf\u0dbb\u0d9a\u0dba\u0d9a\u0dca \u0db6\u0dc0\u0da7 \u0db4\u0dad\u0dca\u0dc0\u0dd2\u0dba \u0dc4\u0dd0\u0d9a\u0dd2 \u0d85\u0dad\u0dbb, \u0db8\u0dd9\u0dc0\u0dbd\u0db8\u0dca \u0db8\u0dad \u0dc0\u0dd2\u0dc1\u0dca\u0dc0\u0dcf\u0dc3\u0dba \u0db1\u0ddc\u0dad\u0db6\u0dcf \u0dc1\u0d9a\u0dca\u0dad\u0dd2\u0db8\u0dad\u0dca \u0daf\u0ddd\u0dc2 \u0db1\u0dd2\u0dbb\u0dcf\u0d9a\u0dbb\u0dab \u0d9a\u0dd4\u0dc3\u0dbd\u0dad\u0dcf \u0dc0\u0dbb\u0dca\u0db0\u0db1\u0dba \u0dc0\u0dd3\u0db8 \u0dc0\u0dc5\u0d9a\u0dca\u0dc0\u0dba\u0dd2.",
+          "Debugger \u0d91\u0d9a\u0d9a\u0dca \u0db7\u0dcf\u0dc0\u0dd2\u0dad\u0dcf \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0d85\u0dc0\u0dcf\u0dc3\u0dd2 \u0d9a\u0dd2\u0dc3\u0dd2\u0dc0\u0d9a\u0dca \u0db1\u0dd0\u0dad."
+        ],
+        "correct": 0,
+        "explanation": "\u0dc0\u0dd0\u0da9\u0dd2\u0db4\u0dd4\u0dbb \u0da9\u0dd2\u0db6\u0d9c\u0dbb\u0dca \u0db8\u0dad \u0dc0\u0dd2\u0dc1\u0dca\u0dc0\u0dcf\u0dc3\u0dba \u0dad\u0dd0\u0db6\u0dd3\u0db8 \u0db1\u0dd2\u0dc3\u0dcf \u0dc3\u0d82\u0dc0\u0dbb\u0dca\u0db0\u0d9a\u0dba\u0db1\u0dca\u0da7 \u0d9a\u0dda\u0dad\u0dba \u0d9c\u0dd0\u0db1 \u0dad\u0dbb\u0dca\u0d9a\u0dcf\u0db1\u0dd4\u0d9a\u0dd6\u0dbd\u0dc0 \u0dc3\u0dd2\u0dad\u0dd3\u0db8\u0dda \u0dc4\u0dd0\u0d9a\u0dd2\u0dba\u0dcf\u0dc0, \u0dc4\u0dd0\u0dc3\u0dd2\u0dbb\u0dd3\u0db8\u0dca \u0db4\u0dd4\u0dbb\u0ddd\u0d9a\u0dae\u0db1\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0dc4\u0dd0\u0d9a\u0dd2\u0dba\u0dcf\u0dc0 \u0dc3\u0dc4 \u0d9a\u0dda\u0dad \u0dc3\u0db8\u0dcf\u0dbd\u0ddd\u0da0\u0db1\u0dba \u0dc4\u0dcf \u0db8\u0dcf\u0db1\u0dc3\u0dd2\u0d9a \u0d85\u0db1\u0dd4\u0d9a\u0dbb\u0dab\u0dba \u0db8\u0d9c\u0dd2\u0db1\u0dca \u0daf\u0ddd\u0dc2 \u0dc4\u0db3\u0dd4\u0db1\u0dcf\u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0dda \u0dc4\u0dd0\u0d9a\u0dd2\u0dba\u0dcf\u0dc0 \u0dc0\u0dbb\u0dca\u0db0\u0db1\u0dba \u0d9a\u0dbb\u0d9c\u0dd0\u0db1\u0dd3\u0db8 \u0dc0\u0dd0\u0dc5\u0dd0\u0d9a\u0dca\u0dc0\u0dd2\u0dba \u0dc4\u0dd0\u0d9a\u0dd2\u0dba. \u0da9\u0dd2\u0db6\u0d9c\u0dbb\u0dca \u0db7\u0dcf\u0dc0\u0dd2\u0dad\u0dba \u0d85\u0db1\u0dd9\u0d9a\u0dd4\u0dad\u0dca \u0da9\u0dd2\u0db6\u0d9c\u0dd2\u0db1\u0dca \u0d9a\u0dca\u200d\u0dbb\u0db8 \u0dc3\u0db8\u0d9f \u0dc3\u0db8\u0db6\u0dbb \u0d9a\u0dd2\u0dbb\u0dd3\u0db8 \u0dc0\u0dd0\u0daf\u0d9c\u0dad\u0dca \u0dc0\u0dda."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1\u0d9a \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0dd3\u0db8 \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad \u0dc3\u0dca\u0dae\u0dcf\u0db1\u0dba\u0d9a\u0daf\u0dd3 \u0db1\u0dd0\u0dc0\u0dd0\u0dad\u0dca\u0dc0\u0dd3\u0db8 \u0dc3\u0db8\u0dca\u0db6\u0db1\u0dca\u0db0 \u0dc0\u0db1 \u0daf\u0ddd\u0dc2\u0dc4\u0dbb\u0dab \u0d9a\u0dca\u200d\u0dbb\u0db8\u0dba \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0d9a\u0dda\u0dad \u0db4\u0dd0\u0dad\u0dd2\u0d9a\u0da9 \u0dc3\u0dd1\u0daf\u0dd3\u0db8",
+          "\u0db6\u0dca\u200d\u0dbb\u0dda\u0d9a\u0dca\u0db4\u0ddc\u0dba\u0dd2\u0db1\u0dca\u0da7\u0dca",
+          "\u0dc3\u0dca stack \u0dc3\u0ddc\u0dba\u0dcf \u0d9c\u0dd0\u0db1\u0dd3\u0db8",
+          "\u0db8\u0dad\u0d9a \u0dc0\u0dd2\u0dc1\u0dca\u0dbd\u0dda\u0dc2\u0dab\u0dba"
+        ],
+        "correct": 0,
+        "explanation": "\u0db6\u0dca\u200d\u0dbb\u0dda\u0d9a\u0dca\u0db4\u0ddc\u0dba\u0dd2\u0db1\u0dca\u0da7\u0dca \u0d91\u0d9a\u0d9a\u0dca \u0dba\u0db1\u0dd4 \u0d9a\u0dda\u0dad\u0dba\u0dda \u0dc3\u0dbd\u0d9a\u0dd4\u0dab\u0dd4 \u0d9a\u0dbb\u0db1 \u0dbd\u0daf \u0dc3\u0dca\u0dae\u0dcf\u0db1\u0dba\u0d9a\u0dca \u0dc0\u0db1 \u0d85\u0dad\u0dbb \u0d91\u0db8 \u0dbb\u0dda\u0d9b\u0dcf\u0dc0\u0da7 \u0db4\u0dd0\u0db8\u0dd2\u0dab\u0dd2 \u0dc0\u0dd2\u0da7 \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0dd3\u0db8 \u0db1\u0dd0\u0dc0\u0dd0\u0dad\u0dca\u0dc0\u0dd3\u0db8\u0da7 \u0da9\u0dd2\u0db6\u0d9c\u0dbb\u0dba\u0da7 \u0d8b\u0db4\u0daf\u0dd9\u0dc3\u0dca \u0daf\u0dd9\u0db1 \u0d85\u0dad\u0dbb \u0d91\u0db8\u0d9f\u0dd2\u0db1\u0dca \u0dc3\u0d82\u0dc0\u0dbb\u0dca\u0db0\u0d9a\u0dba\u0dcf\u0da7 \u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1\u0dda \u0dad\u0dad\u0dca\u0dc0\u0dba \u0db4\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dcf \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0d89\u0da9 \u0dc3\u0dbd\u0dc3\u0dba\u0dd2."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Debugger \u0d91\u0d9a\u0d9a 'Step Over' \u0dba\u0db1\u0dd4 \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0d8a\u0dc5\u0d9f \u0d9a\u0dda\u0dad \u0db4\u0dda\u0dc5\u0dd2\u0dba \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dbb\u0db1\u0dca\u0db1, \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad \u0d87\u0db8\u0dad\u0dd4\u0db8\u0dca \u0d87\u0dad\u0dd4\u0dc5\u0dad\u0dca \u0d9a\u0dbb\u0db8\u0dd2\u0db1\u0dca.",
+          "\u0d8a\u0dc5\u0d9f \u0d9a\u0dda\u0dad \u0db4\u0dda\u0dc5\u0dd2\u0dba \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dbb\u0db1\u0dca\u0db1, \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad \u0d87\u0db8\u0dad\u0dd4\u0db8\u0dca \u0db8\u0d9f\u0dc4\u0dd0\u0dbb \u0dba\u0db1\u0dca\u0db1.",
+          "\u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1 \u0db8\u0dd4\u0dbd \u0dc3\u0dd2\u0da7\u0db8 \u0db1\u0dd0\u0dc0\u0dad \u0d86\u0dbb\u0db8\u0dca\u0db7 \u0d9a\u0dbb\u0db1\u0dca\u0db1.",
+          "\u0d8a\u0dc5\u0d9f \u0db6\u0dd2\u0db3\u0dd4\u0db8\u0dca \u0dbd\u0d9a\u0dca\u0dc2\u0dca\u200d\u0dba\u0dba \u0daf\u0d9a\u0dca\u0dc0\u0dcf \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dd2\u0dbb\u0dd3\u0db8 \u0daf\u0dd2\u0d9c\u0da7\u0db8 \u0d9a\u0dbb\u0d9c\u0dd9\u0db1 \u0dba\u0db1\u0dca\u0db1."
+        ],
+        "correct": 0,
+        "explanation": "'\u0db4\u0dd2\u0dba\u0dc0\u0dbb \u0d89\u0d9a\u0dca\u0db8\u0dc0\u0dcf \u0dba\u0db1\u0dca\u0db1' \u0dc0\u0dd2\u0db0\u0dcf\u0db1\u0dba \u0dc0\u0dad\u0dca\u0db8\u0db1\u0dca \u0db4\u0dda\u0dc5\u0dd2\u0dba \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dbb\u0dba\u0dd2, \u0db1\u0db8\u0dd4\u0dad\u0dca \u0d91\u0db8 \u0db4\u0dda\u0dc5\u0dd2\u0dba\u0dda \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad\u0dba\u0d9a\u0dca \u0d87\u0db8\u0dad\u0dd3\u0db8\u0d9a\u0dca \u0dad\u0dd2\u0db6\u0dda \u0db1\u0db8\u0dca, \u0d91\u0dba \u0db4\u0dda\u0dc5\u0dd2\u0dba\u0dd9\u0db1\u0dca \u0db4\u0dda\u0dc5\u0dd2\u0dba\u0da7 \u0db1\u0ddc\u0d9c\u0ddc\u0dc3\u0dca \u0dc3\u0db8\u0dca\u0db4\u0dd6\u0dbb\u0dca\u0dab \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad\u0dba\u0db8 \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dbb\u0dba\u0dd2. \u0db8\u0dd9\u0dba \u0dc4\u0ddc\u0db3\u0dd2\u0db1\u0dca \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0db1 \u0db6\u0dc0 \u0daf\u0db1\u0dca\u0db1\u0dcf \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad \u0d89\u0d9a\u0dca\u0db8\u0db1\u0dd2\u0db1\u0dca \u0db8\u0d9f \u0dc4\u0dd0\u0dbb\u0dd3\u0db8\u0da7 \u0db4\u0dca\u200d\u0dbb\u0dba\u0ddd\u0da2\u0db1\u0dc0\u0dad\u0dca \u0dc0\u0dda."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0db8\u0dad\u0d9a \u0d9a\u0dcf\u0db1\u0dca\u0daf\u0dd4\u0dc0\u0dd3\u0db8\u0dca \u0dc4\u0db3\u0dd4\u0db1\u0dcf \u0d9c\u0dd0\u0db1\u0dd3\u0db8 \u0dc3\u0db3\u0dc4\u0dcf \u0dc0\u0da9\u0dcf\u0dad\u0dca \u0db4\u0dca\u200d\u0dbb\u0dba\u0ddd\u0da2\u0db1\u0dc0\u0dad\u0dca \u0dc0\u0db1\u0dca\u0db1\u0dda \u0d9a\u0dd4\u0db8\u0db1 \u0daf\u0ddd\u0dc2\u0dc4\u0dbb\u0dab \u0dad\u0dcf\u0d9a\u0dca\u0dc2\u0dab\u0dba\u0daf?",
+        "options": [
+          "\u0d9a\u0dda\u0dad\u0dba \u0db4\u0dda\u0dc5\u0dd2\u0dba\u0dd9\u0db1\u0dca \u0db4\u0dda\u0dc5\u0dd2\u0dba\u0da7 \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dd2\u0dbb\u0dd3\u0db8.",
+          "\u0d87\u0db8\u0dad\u0dd4\u0db8\u0dca \u0dad\u0ddc\u0d9c\u0dba \u0dc0\u0dd2\u0dc1\u0dca\u0dbd\u0dda\u0dc2\u0dab\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8.",
+          "\u0db8\u0dad\u0d9a \u0db4\u0dd0\u0dad\u0dd2\u0d9a\u0da9 \u0dc3\u0dd0\u0d9a\u0dc3\u0dd3\u0db8 \u0dc3\u0dc4 \u0dc0\u0dd2\u0dc1\u0dca\u0dbd\u0dda\u0dc2\u0dab\u0dba.",
+          "\u0d85\u0dc4\u0db9\u0dd4 \u0dbd\u0dd9\u0dc3 \u0db6\u0dca\u200d\u0dbb\u0dda\u0d9a\u0dca\u0db4\u0ddc\u0dba\u0dd2\u0db1\u0dca\u0da7\u0dca \u0dc3\u0d9a\u0dc3\u0dca \u0d9a\u0dd2\u0dbb\u0dd3\u0db8."
+        ],
+        "correct": 0,
+        "explanation": "\u0db8\u0dad\u0d9a \u0db4\u0dd0\u0dad\u0dd2\u0d9a\u0da9 \u0db8\u0dd9\u0dc0\u0dbd\u0db8\u0dca, \u0db6\u0ddc\u0dc4\u0ddd \u0dc0\u0dd2\u0da7 \u0db1\u0dd2\u0daf\u0ddc\u0dc3\u0dca\u0d9a\u0dbb\u0dab \u0db8\u0dd9\u0dc0\u0dbd\u0db8\u0dca \u0dc3\u0db8\u0d9f \u0d92\u0d9a\u0dcf\u0db6\u0daf\u0dca\u0db0 \u0d9a\u0dbb \u0dc4\u0ddd \u0dc0\u0dd9\u0db1\u0db8 \u0d8b\u0db4\u0dba\u0ddd\u0d9c\u0dd2\u0dad\u0dcf \u0dbd\u0dd9\u0dc3 \u0dbd\u0db6\u0dcf \u0d9c\u0dad \u0dc4\u0dd0\u0d9a\u0dd2 \u0d85\u0dad\u0dbb, \u0db8\u0dad\u0d9a\u0dba \u0dc0\u0dd9\u0db1\u0dca \u0d9a\u0dd2\u0dbb\u0dd3\u0db8 \u0dc3\u0dc4 \u0db1\u0dd2\u0daf\u0dc4\u0dc3\u0dca \u0d9a\u0dd2\u0dbb\u0dd3\u0db8 \u0db1\u0dd2\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dab\u0dba \u0d9a\u0dbb\u0dba\u0dd2, \u0db8\u0dad\u0d9a\u0dba \u0dc0\u0dd9\u0db1\u0dca \u0d9a\u0dbb \u0d87\u0dad\u0dd2 \u0db1\u0db8\u0dd4\u0dad\u0dca \u0d9a\u0dd2\u0dc3\u0dd2 \u0dc0\u0dd2\u0da7\u0dd9\u0d9a\u0dad\u0dca \u0db1\u0dd2\u0daf\u0dc4\u0dc3\u0dca \u0db1\u0ddc\u0d9a\u0dbb\u0db1 \u0db8\u0dad\u0d9a \u0d9a\u0dcf\u0db1\u0dca\u0daf\u0dd4\u0dc0\u0dd3\u0db8\u0dca \u0dc4\u0db3\u0dd4\u0db1\u0dcf \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0da7 \u0dc4\u0dd0\u0d9a\u0dd2 \u0dc0\u0dda."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Debugger \u0d91\u0d9a\u0d9a \u0db8\u0dd6\u0dbd\u0dd2\u0d9a \u0d85\u0dbb\u0db8\u0dd4\u0dab \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0dc0\u0dda\u0d9c\u0dc0\u0dad\u0dca \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0dd3\u0db8 \u0dc3\u0db3\u0dc4\u0dcf \u0d9a\u0dda\u0dad\u0dba \u0db4\u0dca\u200d\u0dbb\u0dc1\u0dc3\u0dca\u0dad \u0d9a\u0dbb\u0db1\u0dca\u0db1.",
+          "\u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1\u0d9a \u0d87\u0dad\u0dd2 \u0daf\u0ddd\u0dc2 \u0dc4\u0db3\u0dd4\u0db1\u0dcf\u0d9c\u0dd9\u0db1 \u0d92\u0dc0\u0dcf \u0db1\u0dd2\u0dc0\u0dd0\u0dbb\u0daf\u0dd2 \u0d9a\u0dd2\u0dbb\u0dd3\u0db8.",
+          "\u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dc5 \u0dc4\u0dd0\u0d9a\u0dd2 \u0d9c\u0ddc\u0db1\u0dd4 \u0db6\u0dc0\u0da7 \u0db8\u0dd6\u0dbd\u0dcf\u0dc1\u0dca\u200d\u0dbb \u0d9a\u0dda\u0dad \u0dc3\u0db8\u0dca\u0db4\u0dcf\u0daf\u0db1\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7.",
+          "\u0dc0\u0dca\u200d\u0dba\u0dcf\u0db4\u0dd8\u0dad\u0dd2\u0dba\u0d9a\u0dca \u0dc3\u0db3\u0dc4\u0dcf \u0dc3\u0dca\u0dc0\u0dba\u0d82\u0d9a\u0dca\u200d\u0dbb\u0dd3\u0dba\u0dc0 \u0dbd\u0dd2\u0dba\u0d9a\u0dd2\u0dba\u0dc0\u0dd2\u0dbd\u0dd2 \u0da2\u0db1\u0db1\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7."
+        ],
+        "correct": 0,
+        "explanation": "Debugger \u0d91\u0d9a\u0d9a \u0db4\u0dca\u200d\u0dbb\u0db0\u0dcf\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dba\u0dba \u0dc0\u0db1\u0dca\u0db1\u0dda \u0d9a\u0dda\u0dad\u0dba \u0db4\u0dd2\u0dba\u0dc0\u0dbb\u0dd9\u0db1\u0dca \u0db4\u0dd2\u0dba\u0dc0\u0dbb \u0dc0\u0dd2\u0db8\u0dbb\u0dca\u0dc1\u0db1\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7, \u0dc0\u0dd2\u0da0\u0dbd\u0dca\u200d\u0dba\u0dba\u0db1\u0dca \u0db4\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dcf \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0dc3\u0dc4 \u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1\u0dda \u0d9c\u0db8\u0db1\u0dca \u0db8\u0d9c \u0d85\u0dc0\u0db6\u0ddd\u0db0 \u0d9a\u0dbb \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0da7 \u0d89\u0da9 \u0daf\u0dd3\u0db8\u0dd9\u0db1\u0dca \u0dc3\u0d82\u0dc0\u0dbb\u0dca\u0db0\u0d9a\u0dba\u0dd2\u0db1\u0dca\u0da7 \u0d94\u0dc0\u0dd4\u0db1\u0dca\u0d9c\u0dda \u0d9a\u0dda\u0dad\u0dba\u0dda \u0d87\u0dad\u0dd2 \u0daf\u0ddd\u0dc2 \u0dc3\u0ddc\u0dba\u0dcf \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0da7 \u0dc3\u0dc4 \u0db1\u0dd2\u0dc0\u0dd0\u0dbb\u0daf\u0dd2 \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0dc3\u0dc4\u0dcf\u0dba \u0dc0\u0dd3\u0db8\u0dba\u0dd2."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Debug \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0dc3\u0db1\u0dca\u0daf\u0dbb\u0dca\u0db7\u0dba \u0dad\u0dd4\u0dc5 'watch' \u0dba\u0db1\u0dd4 \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0dc3\u0dca\u0dc0\u0dba\u0d82\u0d9a\u0dca\u200d\u0dbb\u0dd3\u0dba\u0dc0 \u0daf\u0ddd\u0dc2 \u0db1\u0dd2\u0dc0\u0dd0\u0dbb\u0daf\u0dd2 \u0d9a\u0dbb\u0db1 \u0dc0\u0dd2\u0dc1\u0dda\u0dc2\u0dcf\u0d82\u0d9c\u0dba\u0d9a\u0dd2.",
+          "\u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda\u0daf\u0dd3 \u0dc0\u0dd2\u0da0\u0dbd\u0dca\u200d\u0dba\u0dba\u0d9a \u0dc4\u0ddd \u0db4\u0dca\u200d\u0dbb\u0d9a\u0dcf\u0dc1\u0db1\u0dba\u0d9a \u0d85\u0d9c\u0dba \u0db1\u0dd2\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dab\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0dba\u0dcf\u0db1\u0dca\u0dad\u0dca\u200d\u0dbb\u0dab\u0dba\u0d9a\u0dca.",
+          "\u0db8\u0dad\u0d9a \u0dc0\u0dd9\u0db1\u0dca\u0d9a\u0dd2\u0dbb\u0dd3\u0db8 \u0daf\u0dd8\u0dc1\u0dca\u200d\u0dba\u0db8\u0dcf\u0db1 \u0d9a\u0dd2\u0dbb\u0dd3\u0db8 \u0dc3\u0db3\u0dc4\u0dcf \u0db8\u0dd9\u0dc0\u0dbd\u0db8\u0d9a\u0dca.",
+          "\u0dc0\u0dd2\u0dc1\u0dda\u0dc2\u0dd2\u0dad \u0d9a\u0ddc\u0db1\u0dca\u0daf\u0dda\u0dc3\u0dd2 \u0dba\u0da7\u0dad\u0dda \u0db4\u0db8\u0dab\u0d9a\u0dca \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0db1 \u0db6\u0dd2\u0db3\u0dd2 \u0dbd\u0d9a\u0dca\u0dc2\u0dca\u200d\u0dba \u0dc0\u0dbb\u0dca\u0d9c\u0dba\u0d9a\u0dd2."
+        ],
+        "correct": 0,
+        "explanation": "\u0dc0\u0dd0\u0da9\u0dc3\u0da7\u0dc4\u0db1 \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0dc0\u0db1 \u0dc0\u0dd2\u0da7 \u0dc0\u0dd2\u0da0\u0dbd\u0dca\u200d\u0dba\u0dba\u0d9a \u0dc4\u0ddd \u0db4\u0dca\u200d\u0dbb\u0d9a\u0dcf\u0dc1\u0db1\u0dba\u0d9a \u0d85\u0d9c\u0dba \u0dc0\u0dd9\u0db1\u0dc3\u0dca \u0dc0\u0db1 \u0d86\u0d9a\u0dcf\u0dbb\u0dba \u0db1\u0dd2\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dab\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0d94\u0dbb\u0dbd\u0ddd\u0dc3\u0dd4\u0dc0\u0d9a\u0dca \u0d94\u0db6\u0da7 \u0d89\u0da9 \u0dc3\u0dbd\u0dc3\u0dba\u0dd2, \u0d91\u0db8\u0d9f\u0dd2\u0db1\u0dca \u0d9a\u0dda\u0dad\u0dba \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf \u0d9a\u0dbb\u0db1 \u0d86\u0d9a\u0dcf\u0dbb\u0dba \u0dad\u0dda\u0dbb\u0dd4\u0db8\u0dca \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0da7 \u0d94\u0db6\u0da7 \u0d8b\u0db4\u0d9a\u0dcf\u0dbb\u0dd3 \u0dc0\u0dda."
+      }
+    ]
+  },
+  "explain quantum mechanics_medium_10_sinhala": {
+    "topic": "explain quantum mechanics",
+    "difficulty": "medium",
+    "language": "Sinhala",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "question": "\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0dba\u0dcf\u0db1\u0dca\u0dad\u0dca\u200d\u0dbb \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dc0\u0dda\u0daf\u0dd3 \u0db1\u0dd2\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0d9a\u0dba\u0dcf\u0d9c\u0dda \u0dc0\u0dd0\u0daf\u0d9c\u0dad\u0dca\u0d9a\u0db8 \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0db4\u0daf\u0dca\u0db0\u0dad\u0dd2\u0dba\u0d9a\u0dca \u0db1\u0dd2\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dab\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dc0\u0dbd\u0dd2\u0dba \u0db8\u0d9c\u0dd2\u0db1\u0dca \u0d91\u0dc4\u0dd2 \u0dad\u0dad\u0dca\u0dad\u0dca\u0dc0\u0dba \u0dc0\u0dd9\u0db1\u0dc3\u0dca \u0d9a\u0dc5 \u0dc4\u0dd0\u0d9a\u0dd2\u0dba.",
+          "\u0db1\u0dd2\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0d9a\u0dba\u0dcf\u0da7 \u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0dc3\u0d82\u0dc3\u0dd2\u0daf\u0dca\u0db0\u0dd2 \u0d9a\u0dd9\u0dbb\u0dd9\u0dc4\u0dd2 \u0db6\u0dbd\u0db4\u0dd1\u0db8\u0d9a\u0dca \u0db1\u0dd0\u0dad.",
+          "\u0db1\u0dd2\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0d9a\u0dba\u0dcf\u0da7 \u0d86\u0dbd\u0ddd\u0d9a\u0dba\u0dda \u0dc0\u0dda\u0d9c\u0dba \u0db4\u0dcf\u0dbd\u0db1\u0dba \u0d9a\u0dc5 \u0dc4\u0dd0\u0d9a\u0dd2\u0dba.",
+          "\u0db1\u0dd2\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0d9a\u0dba\u0dcf \u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0dc3\u0dca\u0d9a\u0db1\u0dca\u0db0\u0dba \u0dad\u0dd3\u0dbb\u0dab\u0dba \u0d9a\u0dbb\u0dba\u0dd2."
+        ],
+        "correct": 0,
+        "explanation": "\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0dba\u0dcf\u0db1\u0dca\u0dad\u0dca\u200d\u0dbb \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dc0\u0dda\u0daf\u0dd3, \u0db8\u0dd0\u0db1\u0dd3\u0db8 \u0dc4\u0ddd \u0db1\u0dd2\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dab\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dc0 \u0db8\u0d9c\u0dd2\u0db1\u0dca \u0dad\u0dbb\u0d82\u0d9c \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad\u0dba \u0db6\u0dd2\u0db3 \u0dc0\u0dd0\u0da7\u0dd3\u0db8\u0da7 \u0dc4\u0dda\u0dad\u0dd4 \u0dc0\u0dd2\u0dba \u0dc4\u0dd0\u0d9a\u0dd2 \u0d85\u0dad\u0dbb, \u0d91\u0db8\u0d9f\u0dd2\u0db1\u0dca \u0db4\u0daf\u0dca\u0db0\u0dad\u0dd2\u0dba\u0d9a\u0da7 \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad \u0dad\u0dad\u0dca\u0dc0\u0dba\u0d9a\u0dca \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0da7 \u0db6\u0dbd \u0d9a\u0dd9\u0dbb\u0dd9\u0dba\u0dd2. \u0db8\u0dd9\u0dba \u0dc3\u0db8\u0dca\u0db7\u0dcf\u0dc0\u0dca\u200d\u0dba \u0db7\u0dde\u0dad\u0dd2\u0d9a \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dc0\u0da7 \u0dc0\u0da9\u0dcf \u0d87\u0dad\u0dd2 \u0db4\u0dca\u200d\u0dbb\u0db0\u0dcf\u0db1 \u0dc0\u0dd9\u0db1\u0dc3\u0d9a\u0dd2."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0db4\u0dca\u0dbd\u0dcf\u0db1\u0dca\u0d9a\u0dca \u0db1\u0dd2\u0dba\u0dad\u0dba (h) \u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0dba\u0dcf\u0db1\u0dca\u0dad\u0dca\u200d\u0dbb \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dc0\u0dda\u0daf\u0dd3 \u0d89\u0da7\u0dd4 \u0d9a\u0dbb\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dba\u0db7\u0dcf\u0dbb\u0dba \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0d91\u0dba \u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0db6\u0dbd\u0db4\u0dd1\u0db8\u0dca \u0dc0\u0dd0\u0daf\u0d9c\u0dad\u0dca \u0dc0\u0db1 \u0db4\u0dbb\u0dd2\u0db8\u0dcf\u0dab\u0dba \u0dad\u0dd3\u0dbb\u0dab\u0dba \u0d9a\u0dbb\u0dba\u0dd2.",
+          "\u0d91\u0dba \u0d86\u0dbd\u0ddd\u0d9a\u0dba\u0dda \u0dc0\u0dda\u0d9c\u0dba\u0dba\u0dd2.",
+          "\u0d9c\u0dd4\u0dbb\u0dd4\u0dad\u0dca\u0dc0 \u0db1\u0dd2\u0dba\u0dad\u0dba\u0dba\u0dd2.",
+          "\u0d91\u0dba \u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0dc3\u0dca\u0d9a\u0db1\u0dca\u0db0\u0dba \u0dad\u0dd3\u0dbb\u0dab\u0dba \u0d9a\u0dbb\u0dba\u0dd2."
+        ],
+        "correct": 0,
+        "explanation": "\u0db4\u0dca\u0dbd\u0dcf\u0db1\u0dca\u0d9a\u0dca \u0db1\u0dd2\u0dba\u0dad\u0dba \u0d9a\u0dd2\u0dba\u0db1\u0dca\u0db1\u0dda \u0db4\u0dca\u200d\u0dbb\u0d9a\u0dcf\u0dc1 \u0d9a\u0daf\u0db8\u0dca\u0db7\u0dba\u0d9a \u0dc1\u0d9a\u0dca\u0dad\u0dd2\u0dba \u0dc3\u0dc4 \u0d91\u0dc4\u0dd2 \u0dc3\u0d82\u0d9b\u0dca\u200d\u0dba\u0dcf\u0dad\u0dba \u0d85\u0dad\u0dbb \u0dc3\u0db8\u0dca\u0db6\u0db1\u0dca\u0db0\u0dba \u0daf\u0d9a\u0dca\u0dc0\u0db1 \u0db8\u0dd6\u0dbd\u0dd2\u0d9a \u0db7\u0dde\u0dad\u0dd2\u0d9a \u0db1\u0dd2\u0dba\u0dad\u0dba\u0d9a\u0dd2. \u0d91\u0dba \u0db8\u0dd6\u0dbd\u0dd2\u0d9a \u0dc0\u0dc1\u0dba\u0dd9\u0db1\u0dca \u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0db6\u0dbd\u0db4\u0dd1\u0db8\u0dca \u0daf\u0dd0\u0d9a\u0dd2\u0dba \u0dc4\u0dd0\u0d9a\u0dd2 \u0db4\u0dbb\u0dd2\u0db8\u0dcf\u0dab\u0dba \u0db1\u0dd2\u0dbb\u0dca\u0dc0\u0da0\u0db1\u0dba \u0d9a\u0dbb\u0dba\u0dd2."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0db6\u0dd0\u0db3\u0dd2\u0dba\u0dcf\u0dc0 \u0dba\u0db1\u0dd4 \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0d85\u0d82\u0dc1\u0dd4 \u0daf\u0dd9\u0d9a\u0d9a\u0dca \u0d91\u0d9a\u0dd2\u0db1\u0dd9\u0d9a \u0dc3\u0db8\u0dca\u0db6\u0db1\u0dca\u0db0 \u0dc0\u0dd3 \u0daf\u0dd4\u0dbb\u0dd2\u0db1\u0dca \u0dc0\u0dd4\u0dc0\u0daf \u0d91\u0d9a\u0db8 \u0d89\u0dbb\u0dab\u0db8\u0d9a\u0dca \u0db6\u0dd9\u0daf\u0dcf\u0d9c\u0db1\u0dca\u0db1\u0dcf \u0dc3\u0d82\u0dc3\u0dd2\u0daf\u0dca\u0db0\u0dd2\u0dba\u0d9a\u0dd2.",
+          "\u0db4\u0dc0\u0dad\u0dd2\u0db1 \u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0dbd\u0dd2\u0db1\u0dca \u0db1\u0dc0 \u0d85\u0d82\u0dc1\u0dd4 \u0db1\u0dd2\u0dbb\u0dca\u0db8\u0dcf\u0dab\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dc0\u0dbd\u0dd2\u0dba.",
+          "\u0d85\u0d82\u0dc1\u0dd4 \u0d9c\u0dd4\u0dbb\u0dd4\u0dad\u0dca\u0dc0\u0dcf\u0d9a\u0dbb\u0dca\u0dc2\u0dab \u0d9a\u0dca\u0dc2\u0dda\u0dad\u0dca\u200d\u0dbb \u0dc3\u0db8\u0d9f \u0d85\u0db1\u0dca\u0dad\u0dbb\u0dca\u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf \u0d9a\u0dd2\u0dbb\u0dd3\u0db8.",
+          "\u0dc0\u0dd2\u0d9a\u0dd2\u0dbb\u0dab\u0dc1\u0dd3\u0dbd\u0dd3 \u0db8\u0dd6\u0dbd\u0daf\u0dca\u200d\u0dbb\u0dc0\u0dca\u200d\u0dba \u0daf\u0dd2\u0dbb\u0dcf\u0db4\u0dad\u0dca \u0dc0\u0dd3\u0db8."
+        ],
+        "correct": 0,
+        "explanation": "\u0db4\u0dd0\u0da7\u0dbd\u0dd3 \u0d87\u0dad\u0dd2 \u0d85\u0d82\u0dc1\u0dd4 \u0d91\u0d9a\u0dd2\u0db1\u0dd9\u0d9a \u0dc3\u0db8\u0dca\u0db6\u0db1\u0dca\u0db0 \u0dc0\u0dd3 \u0d87\u0dad\u0dca\u0dad\u0dda \u0d91\u0d9a\u0d9a \u0dad\u0dad\u0dca\u0dad\u0dca\u0dc0\u0dba \u0d9a\u0dca\u0dc2\u0dab\u0dd2\u0d9a\u0dc0 \u0d85\u0db1\u0dd9\u0d9a\u0dd9\u0dc4\u0dd2 \u0dad\u0dad\u0dca\u0dad\u0dca\u0dc0\u0dba\u0da7 \u0db6\u0dbd\u0db4\u0dcf\u0db1 \u0d86\u0d9a\u0dcf\u0dbb\u0dba\u0da7\u0dba, \u0d92\u0dc0\u0dcf \u0dc0\u0dd2\u0dc1\u0dcf\u0dbd \u0daf\u0dd4\u0dbb\u0d9a\u0dd2\u0db1\u0dca \u0dc0\u0dd9\u0db1\u0dca\u0dc0\u0dd3 \u0dad\u0dd2\u0db6\u0dd4\u0dab\u0daf."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0dba\u0dcf\u0db1\u0dca\u0dad\u0dca\u200d\u0dbb \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dc0\u0dda\u0daf\u0dd3 '\u0dc3\u0dd4\u0db4\u0dbb\u0dca\u0db4\u0ddc\u0dc3\u0dd2\u0dc2\u0db1\u0dca' \u0dba\u0db1 \u0db4\u0daf\u0dba \u0db8\u0d9c\u0dd2\u0db1\u0dca \u0d85\u0daf\u0dc4\u0dc3\u0dca \u0d9a\u0dbb\u0db1\u0dca\u0db1\u0dda \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0d91\u0d9a\u0dc0\u0dbb \u0dad\u0dad\u0dca\u0dc0 \u0d9a\u0dd2\u0dc4\u0dd2\u0db4\u0dba\u0d9a \u0db4\u0dd0\u0dc0\u0dad\u0dd3\u0db8\u0dda \u0dc4\u0dd0\u0d9a\u0dd2\u0dba\u0dcf\u0dc0.",
+          "\u0dc3\u0db8\u0dca\u0db6\u0db1\u0dca\u0db0\u0dd2\u0dad \u0d85\u0d82\u0dc1\u0dd4 \u0daf\u0dd9\u0d9a\u0d9a\u0dca \u0d85\u0dad\u0dbb \u0d87\u0dad\u0dd2\u0dc0\u0db1 \u0d85\u0db1\u0dca\u0dad\u0dbb\u0dca\u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dc0.",
+          "\u0dad\u0dbb\u0d82\u0d9c \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad\u0dba \u0db6\u0dd2\u0db3 \u0dc0\u0dd0\u0da7\u0dd3\u0db8.",
+          "\u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0db4\u0dd2\u0dc4\u0dd2\u0da7\u0dd3\u0db8 \u0db8\u0dd0\u0db1\u0dd3\u0db8."
+        ],
+        "correct": 0,
+        "explanation": "\u0dc3\u0dd4\u0db4\u0dd2\u0dbb\u0dd2 \u0dc3\u0dca\u0dae\u0dcf\u0db1\u0d9c\u0dad \u0dc0\u0dd3\u0db8 \u0db8\u0d9c\u0dd2\u0db1\u0dca \u0dc0\u0dd2\u0dc3\u0dca\u0dad\u0dbb \u0d9a\u0dbb\u0db1\u0dca\u0db1\u0dda \u0db8\u0dd0\u0db1\u0dd3\u0db8\u0dda\u0daf\u0dd3 \u0d91\u0d9a\u0dca \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad \u0dad\u0dad\u0dca\u0dc0\u0dba\u0d9a\u0da7 '\u0db6\u0dd2\u0db3 \u0dc0\u0dd0\u0da7\u0dd9\u0db1' \u0dad\u0dd9\u0d9a\u0dca \u0d91\u0d9a\u0dc0\u0dbb \u0dad\u0dad\u0dca\u0dc0 \u0d9a\u0dd2\u0dc4\u0dd2\u0db4\u0dba\u0d9a \u0db4\u0dc0\u0dad\u0dd2\u0db1 \u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0db4\u0daf\u0dca\u0db0\u0dad\u0dd2\u0dba\u0d9a\u0dd2."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0db4\u0dc4\u0dad \u0daf\u0dd0\u0d9a\u0dca\u0dc0\u0dd9\u0db1 \u0dc3\u0d82\u0d9a\u0dbd\u0dca\u0db4 \u0d85\u0dad\u0dd4\u0dbb\u0dd2\u0db1\u0dca \u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0dba\u0dcf\u0db1\u0dca\u0dad\u0dca\u200d\u0dbb \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dc0\u0dda \u0db8\u0dd6\u0dbd\u0dd2\u0d9a \u0db8\u0dd6\u0dbd\u0db0\u0dbb\u0dca\u0db8\u0dba\u0d9a\u0dca \u0db1\u0ddc\u0dc0\u0db1 \u0dc3\u0d82\u0d9a\u0dbd\u0dca\u0db4\u0dba \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0dad\u0dbb\u0d82\u0d9c-\u0d85\u0d82\u0dc1\u0dd4 \u0daf\u0dca\u0dc0\u0ddb\u0dad\u0dba",
+          "\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0db4\u0dd0\u0da7\u0dbd\u0dd3\u0db8",
+          "\u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dba\u0dc0\u0dcf\u0daf\u0dba",
+          "\u0dc3\u0dd4\u0db4\u0dd2\u0dbb\u0dd2 \u0dc3\u0dca\u0dae\u0dcf\u0db1\u0d9c\u0dad \u0d9a\u0dd2\u0dbb\u0dd3\u0db8"
+        ],
+        "correct": 0,
+        "explanation": "\u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad\u0dc0\u0dcf\u0daf\u0dba, \u0dc3\u0dd2\u0daf\u0dd4\u0dc0\u0dd3\u0db8\u0dca \u0db4\u0dd9\u0dbb \u0dad\u0dd3\u0dbb\u0dab\u0dba \u0d9a\u0dbb \u0d87\u0dad\u0dd2 \u0db6\u0dc0\u0da7 \u0dc0\u0db1 \u0d85\u0daf\u0dc4\u0dc3, \u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0dba\u0dcf\u0db1\u0dca\u0dad\u0dca\u200d\u0dbb \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dc0\u0dda \u0dc3\u0db8\u0dca\u0db7\u0dcf\u0dc0\u0dd2\u0dad\u0dcf \u0dc3\u0dca\u0dc0\u0db7\u0dcf\u0dc0\u0dba \u0db8\u0d9c\u0dd2\u0db1\u0dca \u0d85\u0db7\u0dd2\u0dba\u0ddd\u0d9c\u0dba\u0da7 \u0dbd\u0d9a\u0dca \u0dc0\u0dda. \u0dad\u0dbb\u0d82\u0d9c-\u0d85\u0d82\u0dc1\u0dd4 \u0daf\u0dca\u0dc0\u0ddb\u0dad\u0dba, \u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0db4\u0dd0\u0da7\u0dbd\u0dd3\u0db8 \u0dc3\u0dc4 \u0dc3\u0dd4\u0db4\u0dd2\u0dbb\u0dd2 \u0dc3\u0dca\u0dae\u0dcf\u0db1\u0d9c\u0dad \u0d9a\u0dd2\u0dbb\u0dd3\u0db8 \u0db8\u0dd6\u0dbd\u0dd2\u0d9a \u0dc3\u0d82\u0d9a\u0dbd\u0dca\u0db4 \u0dc0\u0dda."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "'\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0dbd\u0dd3\u0db4\u0dca' \u0d9a\u0dd2\u0dba\u0db1\u0dca\u0db1\u0dda \u0db8\u0ddc\u0d9a\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0d89\u0dbd\u0dd9\u0d9a\u0dca\u0da7\u0dca\u200d\u0dbb\u0ddd\u0db1\u0dba\u0d9a \u0dc1\u0d9a\u0dca\u0dad\u0dd2 \u0db8\u0da7\u0dca\u0da7\u0db8\u0dda \u0dc4\u0daf\u0dd2\u0dc3\u0dd2 \u0dc0\u0dd9\u0db1\u0dc3\u0d9a\u0dca.",
+          "\u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0da0\u0dbd\u0dd2\u0dad\u0dba\u0dda \u0dc0\u0dda\u0d9c\u0dba.",
+          "\u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0dc3\u0dca\u0d9a\u0db1\u0dca\u0db0\u0dba \u0db8\u0dd0\u0db1\u0dd3\u0db8.",
+          "\u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a\u0dca \u0d9a\u0dca\u0dc2\u0dba \u0dc0\u0dd3\u0db8\u0da7 \u0d9c\u0dad\u0dc0\u0db1 \u0d9a\u0dcf\u0dbd\u0dba."
+        ],
+        "correct": 0,
+        "explanation": "\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0db4\u0dd2\u0db8\u0dca\u0db8\u0d9a\u0dca \u0dba\u0db1\u0dd4 \u0db4\u0dbb\u0db8\u0dcf\u0dab\u0dd4\u0dc0\u0d9a\u0dca \u0dad\u0dd4\u0dc5 \u0d89\u0dbd\u0dd9\u0d9a\u0dca\u0da7\u0dca\u200d\u0dbb\u0ddd\u0db1\u0dba\u0d9a\u0dca \u0d91\u0d9a\u0dca \u0dc1\u0d9a\u0dca\u0dad\u0dd2 \u0db8\u0da7\u0dca\u0da7\u0db8\u0d9a \u0dc3\u0dd2\u0da7 \u0dad\u0dc0\u0dad\u0dca \u0dc1\u0d9a\u0dca\u0dad\u0dd2 \u0db8\u0da7\u0dca\u0da7\u0db8\u0d9a\u0da7 \u0d85\u0dad\u0dbb\u0db8\u0dd0\u0daf\u0dd2 \u0d85\u0dc0\u0dc3\u0dca\u0dae\u0dcf \u0dc4\u0dbb\u0dc4\u0dcf \u0db1\u0ddc\u0d9c\u0ddc\u0dc3\u0dca \u0dc4\u0daf\u0dd2\u0dc3\u0dd2\u0dba\u0dda \u0dc3\u0dd2\u0daf\u0dd4\u0dc0\u0db1 \u0dc3\u0d82\u0d9a\u0dca\u200d\u0dbb\u0dcf\u0db1\u0dca\u0dad\u0dd2\u0dba\u0d9a\u0dd2."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0dc4\u0dba\u0dd2\u0dc3\u0db1\u0dca\u0db6\u0dbb\u0dca\u0d9c\u0dca\u0d9c\u0dda \u0d85\u0dc0\u0dd2\u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad\u0dad\u0dcf \u0db8\u0dd6\u0dbd\u0db0\u0dbb\u0dca\u0db8\u0dba \u0d9a\u0dd2\u0dba\u0db1\u0dca\u0db1\u0dda \u0db8\u0ddc\u0d9a\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0d9a\u0dd2\u0dc3\u0dd2\u0dba\u0db8\u0dca \u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0db4\u0dd2\u0dc4\u0dd2\u0da7\u0dd3\u0db8 \u0dc3\u0dc4 \u0d9c\u0db8\u0dca\u200d\u0dba\u0dad\u0dcf\u0dc0\u0dba \u0dba\u0db1 \u0daf\u0dd9\u0d9a\u0db8 \u0db4\u0dbb\u0dd2\u0db4\u0dd6\u0dbb\u0dca\u0dab \u0db1\u0dd2\u0dbb\u0dc0\u0daf\u0dca\u200d\u0dba\u0dad\u0dcf\u0dc0\u0dba\u0d9a\u0dd2\u0db1\u0dca \u0daf\u0dd0\u0db1\u0d9c\u0dad \u0db1\u0ddc\u0dc4\u0dd0\u0d9a\u0dd2\u0dba.",
+          "\u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0dc1\u0d9a\u0dca\u0dad\u0dd2\u0dba \u0dc3\u0dd1\u0db8 \u0dc0\u0dd2\u0da7\u0db8 \u0d85\u0dc0\u0dd2\u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad\u0dba\u0dd2.",
+          "\u0d86\u0dbd\u0ddd\u0d9a\u0dba\u0dda \u0dc0\u0dda\u0d9c\u0dba \u0d85\u0dc0\u0dc3\u0dcf\u0db1 \u0dc0\u0dda\u0d9c \u0dc3\u0dd3\u0db8\u0dcf\u0dc0\u0dba\u0dd2.",
+          "\u0d85\u0d82\u0dc1\u0dd4 \u0dc0\u0dbd\u0da7 \u0db4\u0dd0\u0dc0\u0dad\u0dd2\u0dba \u0dc4\u0dd0\u0d9a\u0dca\u0d9a\u0dda \u0dc0\u0dd9\u0db1\u0dc3\u0dca \u0dc0\u0dd6 \u0dc1\u0d9a\u0dca\u0dad\u0dd2 \u0db8\u0da7\u0dca\u0da7\u0db8\u0dca \u0dc0\u0dbd \u0db4\u0db8\u0dab\u0dd2."
+        ],
+        "correct": 0,
+        "explanation": "\u0d85\u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad\u0dad\u0dcf \u0db8\u0dd6\u0dbd\u0db0\u0dbb\u0dca\u0db8\u0dba \u0db4\u0dc0\u0dc3\u0db1\u0dca\u0db1\u0dda \u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0db4\u0dd2\u0dc4\u0dd2\u0da7\u0dd3\u0db8 \u0d9a\u0ddc\u0dad\u0dbb\u0db8\u0dca \u0db1\u0dd2\u0dc0\u0dd0\u0dbb\u0daf\u0dd2\u0dc0 \u0daf\u0db1\u0dca\u0db1\u0dc0\u0dcf\u0daf, \u0d91\u0dc4\u0dd2 \u0d9c\u0db8\u0dca\u200d\u0dba\u0dad\u0dcf\u0dc0\u0dba \u0d91\u0dad\u0dbb\u0db8\u0dca\u0db8 \u0db1\u0dd2\u0dc0\u0dd0\u0dbb\u0daf\u0dd2\u0dc0 \u0daf\u0dd0\u0db1\u0d9c\u0dad \u0db1\u0ddc\u0dc4\u0dd0\u0d9a\u0dd2 \u0db6\u0dc0\u0dad\u0dca, \u0d85\u0db1\u0dd9\u0d9a\u0dca \u0d85\u0dad\u0da7 \u0db6\u0dc0\u0dad\u0dca\u0dba."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0dba\u0dcf\u0db1\u0dca\u0dad\u0dca\u200d\u0dbb \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dc0\u0dda\u0daf\u0dd3 \u0dad\u0dbb\u0d82\u0d9c \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad\u0dba\u0dda \u0d9a\u0dcf\u0dbb\u0dca\u0dba\u0db7\u0dcf\u0dbb\u0dba \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0dba\u0db8\u0dca\u0d9a\u0dd2\u0dc3\u0dd2 \u0dad\u0dad\u0dca\u0dc0\u0dba\u0d9a \u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a\u0dca \u0dc3\u0ddc\u0dba\u0dcf \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0dda \u0dc3\u0db8\u0dca\u0db7\u0dcf\u0dc0\u0dd2\u0dad\u0dcf\u0dc0 \u0dc0\u0dd2\u0dc3\u0dca\u0dad\u0dbb \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7.",
+          "\u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad \u0db4\u0dd2\u0dc4\u0dd2\u0da7\u0dd3\u0db8 \u0dad\u0dd3\u0dbb\u0dab\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7.",
+          "\u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0d9c\u0db8\u0dca\u200d\u0dba\u0dad\u0dcf\u0dc0\u0dba \u0db8\u0dd0\u0db1\u0dd3\u0db8\u0da7.",
+          "\u0d9c\u0dd4\u0dbb\u0dd4\u0dad\u0dca\u0dc0\u0dcf\u0d9a\u0dbb\u0dca\u0dc2\u0dab \u0db6\u0dbd\u0dba \u0db4\u0dd0\u0dc4\u0dd0\u0daf\u0dd2\u0dbd\u0dd2 \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7."
+        ],
+        "correct": 0,
+        "explanation": "\u0dad\u0dbb\u0d82\u0d9c \u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad\u0dba \u0db8\u0d9c\u0dd2\u0db1\u0dca \u0db4\u0daf\u0dca\u0db0\u0dad\u0dd2\u0dba\u0d9a \u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0db8\u0dca \u0dad\u0dad\u0dca\u0dad\u0dca\u0dc0\u0dba \u0db4\u0dd2\u0dc5\u0dd2\u0db6\u0db3 \u0d9c\u0dab\u0dd2\u0dad\u0db8\u0dba \u0dc0\u0dd2\u0dc3\u0dca\u0dad\u0dbb\u0dba\u0d9a\u0dca \u0dc3\u0db4\u0dba\u0db1 \u0d85\u0dad\u0dbb, \u0d91\u0dc4\u0dd2 \u0dc0\u0dbb\u0dca\u0d9c\u0dba \u0db8\u0d9c\u0dd2\u0db1\u0dca \u0daf\u0dd3 \u0d87\u0dad\u0dd2 \u0dc3\u0dca\u0dae\u0dcf\u0db1\u0dba\u0d9a \u0dc4\u0ddd \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad \u0d9c\u0db8\u0dca\u200d\u0dba\u0dad\u0dcf\u0dc0\u0dba\u0d9a\u0dd2\u0db1\u0dca \u0dba\u0dd4\u0dad\u0dca \u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a\u0dca \u0dc3\u0ddc\u0dba\u0dcf \u0d9c\u0dd0\u0db1\u0dd3\u0db8\u0dda \u0dc3\u0db8\u0dca\u0db7\u0dcf\u0dc0\u0dd2\u0dad\u0dcf \u0d9d\u0db1\u0dad\u0dca\u0dc0\u0dba \u0dbd\u0db6\u0dcf \u0daf\u0dd9\u0dba\u0dd2."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0dad\u0dbb\u0d82\u0d9c-\u0d85\u0d82\u0dc1\u0dd4 \u0daf\u0dca\u0dc0\u0ddb\u0dad\u0db7\u0dcf\u0dc0\u0dba \u0db1\u0dd2\u0dbb\u0dd6\u0db4\u0dab\u0dba \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0da7 \u0db1\u0dd2\u0dad\u0dbb \u0db7\u0dcf\u0dc0\u0dd2\u0dad\u0dcf \u0d9a\u0dbb\u0db1 \u0db4\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dab\u0dba \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0daf\u0dca\u0dc0\u0dd2\u0dad\u0dca\u0dc0-\u0dc3\u0dd2\u0daf\u0dd4\u0dbb\u0dd4 \u0db4\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dab\u0dba",
+          "\u0db4\u0dca\u200d\u0dbb\u0d9a\u0dcf\u0dc1 \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dd4\u0dad\u0dca \u0d86\u0da0\u0dbb\u0dab\u0dba",
+          "\u0db8\u0dd2\u0dbd\u0dd2\u0d9a\u0db1\u0dca\u0d9c\u0dda \u0dad\u0dd9\u0dbd\u0dca \u0db6\u0dd2\u0d82\u0daf\u0dd4 \u0db4\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dab\u0dba",
+          "\u0dbb\u0daf\u0dbb\u0dca\u0dc6\u0dbb\u0dca\u0da9\u0dca\u0d9c\u0dda \u0dbb\u0db1\u0dca \u0db4\u0dad\u0dca\u0dbb \u0db4\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dab\u0dba"
+        ],
+        "correct": 0,
+        "explanation": "\u0daf\u0dca\u0dc0\u0dd2\u0dad\u0dca\u0dc0-\u0dc3\u0dd2\u0daf\u0dd4\u0dbb\u0dd4 \u0db4\u0dbb\u0dd3\u0d9a\u0dca\u0dc2\u0dab\u0dba \u0db8\u0d9c\u0dd2\u0db1\u0dca \u0d89\u0dbd\u0dd9\u0d9a\u0dca\u0da7\u0dca\u200d\u0dbb\u0ddd\u0db1 \u0dc0\u0dd0\u0db1\u0dd2 \u0d85\u0d82\u0dc1\u0dd4 \u0dad\u0dbb\u0d82\u0d9c \u0dc0\u0dd0\u0db1\u0dd2 \u0d9c\u0dd4\u0dab \u0db4\u0dd9\u0db1\u0dca\u0db1\u0dd4\u0db8\u0dca \u0d9a\u0dbb\u0db1 \u0db6\u0dc0\u0dad\u0dca, \u0dc3\u0dd2\u0daf\u0dd4\u0dbb\u0dd4 \u0daf\u0dd9\u0d9a\u0d9a\u0dca \u0dc4\u0dbb\u0dc4\u0dcf \u0d9c\u0db8\u0db1\u0dca \u0d9a\u0dbb\u0db8\u0dd2\u0db1\u0dca \u0db6\u0dcf\u0db0\u0dcf \u0dbb\u0da7\u0dcf\u0dc0\u0d9a\u0dca \u0d87\u0dad\u0dd2 \u0d9a\u0dbb\u0db1 \u0db6\u0dc0\u0dad\u0dca \u0db4\u0dd9\u0db1\u0dca\u0db1\u0dd4\u0db8\u0dca \u0d9a\u0dbb\u0dba\u0dd2."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "\u0db4\u0dc4\u0dad \u0daf\u0dd0\u0d9a\u0dca\u0dc0\u0dd9\u0db1 \u0d92\u0dc0\u0dcf\u0dba\u0dd2\u0db1\u0dca \u0db4\u0dca\u200d\u0dbb\u0db8\u0dcf\u0dab\u0dd3\u0d9a\u0dbb\u0dab\u0dba \u0dba\u0db1 \u0dc3\u0d82\u0d9a\u0dbd\u0dca\u0db4\u0dba \u0dc0\u0dd2\u0dc3\u0dca\u0dad\u0dbb \u0d9a\u0dbb\u0db1\u0dca\u0db1\u0dda \u0d9a\u0dd4\u0db8\u0d9a\u0dca\u0daf?",
+        "options": [
+          "\u0dc1\u0d9a\u0dca\u0dad\u0dd2\u0dba, \u0d9c\u0db8\u0dca\u200d\u0dba\u0dad\u0dcf\u0dc0\u0dba \u0dc3\u0dc4 \u0db4\u0daf\u0dca\u0db0\u0dad\u0dd2\u0dba\u0d9a \u0d85\u0db1\u0dd9\u0d9a\u0dd4\u0dad\u0dca \u0d9c\u0dd4\u0dab\u0dcf\u0d82\u0d9c \u0d9c\u0dad \u0dc4\u0dd0\u0d9a\u0dca\u0d9a\u0dda \u0dc0\u0dd9\u0db1\u0dc3\u0dca \u0d85\u0d9c\u0dba\u0db1\u0dca \u0db4\u0db8\u0dab\u0dd2.",
+          "\u0d85\u0d82\u0dc1\u0dd4 \u0d91\u0d9a\u0db8 \u0d85\u0dc0\u0dc3\u0dca\u0dae\u0dcf\u0dc0\u0dda\u0daf\u0dd3 \u0dad\u0dad\u0dca\u0dc0 \u0d9a\u0dd2\u0dc4\u0dd2\u0db4\u0dba\u0d9a \u0db4\u0dd0\u0dc0\u0dad\u0dd2\u0dba \u0dc4\u0dd0\u0d9a\u0dd2\u0dba\u0dd2.",
+          "\u0d85\u0d82\u0dc1\u0dd4 \u0dad\u0dbb\u0d82\u0d9c \u0dbd\u0dd9\u0dc3 \u0dc4\u0dd0\u0dc3\u0dd2\u0dbb\u0dd9\u0db1\u0dc0\u0dcf.",
+          "\u0d85\u0d82\u0dc1\u0dd4\u0dc0\u0d9a \u0d9c\u0dd4\u0dab\u0dcf\u0d82\u0d9c \u0db8\u0dd0\u0db1\u0dd3\u0db8 \u0d91\u0dc4\u0dd2 \u0dad\u0dad\u0dca\u0dad\u0dca\u0dc0\u0dba\u0da7 \u0db6\u0dbd\u0db4\u0dcf\u0dba\u0dd2."
+        ],
+        "correct": 0,
+        "explanation": "\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0dd3\u0d9a\u0dbb\u0dab\u0dba \u0dba\u0db1\u0dd4 \u0dc1\u0d9a\u0dca\u0dad\u0dd2\u0dba \u0dc0\u0dd0\u0db1\u0dd2 \u0d87\u0dad\u0dd0\u0db8\u0dca \u0db7\u0dde\u0dad\u0dd2\u0d9a \u0db4\u0dca\u200d\u0dbb\u0db8\u0dcf\u0dab\u0dc0\u0dbd\u0da7 \u0d85\u0d9b\u0dab\u0dca\u0da9 \u0db4\u0dbb\u0dcf\u0dc3\u0dba\u0d9a \u0d85\u0d9c\u0dba\u0db1\u0dca \u0dc0\u0dd9\u0db1\u0dd4\u0dc0\u0da7 \u0db1\u0dd2\u0dc1\u0dca\u0da0\u0dd2\u0dad, \u0db1\u0dd2\u0dbb\u0dca\u0dc0\u0da0\u0db1\u0dba \u0d9a\u0dbb\u0db1 \u0dbd\u0daf \u0d85\u0d9c\u0dba\u0db1\u0dca (\u0d9a\u0dca\u0dc0\u0ddc\u0db1\u0dca\u0da7\u0dcf) \u0db4\u0db8\u0dab\u0d9a\u0dca \u0dad\u0dd2\u0db6\u0dd2\u0dba \u0dc4\u0dd0\u0d9a\u0dd2 \u0db6\u0dc0\u0dba\u0dd2."
+      }
+    ]
+  },
+  "fashion designing_hard_20_english": {
+    "topic": "fashion designing",
+    "difficulty": "hard",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "question": "What is the purpose of a 'muslin' or 'toile' in the garment construction process?",
+        "options": [
+          "The final version of the garment",
+          "A sample garment made from inexpensive fabric to test the fit and design",
+          "A decorative embellishment added to the finished garment",
+          "A lining fabric used to improve comfort"
+        ],
+        "correct": 1,
+        "explanation": "A muslin or toile is a prototype garment made from inexpensive fabric, such as muslin, used to test the fit, design, and construction techniques before cutting into the final fabric. It allows for adjustments and corrections to be made without wasting expensive materials."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which type of facing is BEST suited for a neckline with sharp, inward curves (e.g., a sweetheart neckline)?",
+        "options": [
+          "Straight facing",
+          "Bias facing",
+          "Shaped facing",
+          "Extended facing"
+        ],
+        "correct": 1,
+        "explanation": "Bias facing, cut on the bias grain of the fabric, provides the necessary stretch and flexibility to conform smoothly to sharp curves without puckering or distortion."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the 'Wabi-sabi' aesthetic philosophy, and how might it influence fashion design?",
+        "options": [
+          "Emphasis on perfect symmetry and flawless execution; inspires minimalist designs.",
+          "Celebration of impermanence, imperfection, and simplicity; inspires designs with natural textures and asymmetry.",
+          "Focus on bold colors and geometric patterns; inspires avant-garde designs.",
+          "Rejection of traditional craftsmanship; inspires designs using only synthetic materials."
+        ],
+        "correct": 1,
+        "explanation": "Wabi-sabi embraces the beauty of imperfection, natural processes, and simplicity. In fashion, this can translate to designs that feature raw edges, natural dyes, visible mending, and a celebration of the unique qualities of materials."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which historical fashion movement significantly influenced the 'Deconstruction' movement of the late 20th century?",
+        "options": [
+          "Art Deco",
+          "Rococo",
+          "Surrealism",
+          "Neoclassicism"
+        ],
+        "correct": 2,
+        "explanation": "Surrealism's focus on the irrational, unexpected juxtapositions, and challenging conventional norms directly influenced the deconstruction movement's rejection of traditional garment construction and aesthetics."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "In couture sewing, what is 'pad stitching' primarily used for?",
+        "options": [
+          "Securing zippers",
+          "Attaching linings",
+          "Shaping and supporting collars and lapels",
+          "Creating decorative topstitching"
+        ],
+        "correct": 2,
+        "explanation": "Pad stitching is a hand-sewing technique used to build shape and structure into collars, lapels, and other garment details in couture construction. It helps create a crisp, tailored look."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the primary purpose of using a 'croquis' in the initial stages of fashion design?",
+        "options": [
+          "Creating a detailed technical drawing",
+          "Experimenting with fabric drapes",
+          "Quickly sketching design ideas and proportions",
+          "Developing a final presentation rendering"
+        ],
+        "correct": 3,
+        "explanation": "A croquis is a quick, preliminary sketch used to capture initial design ideas, explore silhouettes, and establish proportions before moving on to more detailed drawings or pattern making."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which of the following is a critical consideration when designing for adaptive clothing?",
+        "options": [
+          "Following the latest runway trends",
+          "Using only expensive, luxury fabrics",
+          "Ease of dressing and undressing for individuals with limited mobility",
+          "Prioritizing complex and intricate designs"
+        ],
+        "correct": 2,
+        "explanation": "Adaptive clothing focuses on functionality and accessibility for people with disabilities or mobility limitations. Ease of dressing, comfortable closures, and modifications for medical devices are key design considerations."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which design principle refers to the visual weight and arrangement of elements within a design to create a sense of equilibrium?",
+        "options": [
+          "Harmony",
+          "Emphasis",
+          "Balance",
+          "Rhythm"
+        ],
+        "correct": 2,
+        "explanation": "Balance in design refers to the distribution of visual weight to create a sense of stability and equilibrium. It can be symmetrical, asymmetrical, or radial, depending on the arrangement of elements."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which of the following is a characteristic of 'haute couture'?",
+        "options": [
+          "Mass-produced garments available in department stores",
+          "Ready-to-wear collections designed for a wide audience",
+          "Custom-made garments created with exceptional craftsmanship and expensive materials",
+          "Affordable clothing made with sustainable practices"
+        ],
+        "correct": 2,
+        "explanation": "Haute couture is the highest level of fashion design, characterized by custom-made garments, exceptional craftsmanship, luxurious materials, and adherence to strict standards set by the Chambre Syndicale de la Haute Couture."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the 'vanishing point' in fashion illustration primarily used for?",
+        "options": [
+          "Creating realistic fabric textures",
+          "Adding shading and highlights",
+          "Establishing perspective and depth",
+          "Drawing accurate facial features"
+        ],
+        "correct": 2,
+        "explanation": "The vanishing point is a key element in perspective drawing. It helps create the illusion of depth and distance by converging parallel lines, making the illustration appear more realistic."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the 'golden ratio' (approximately 1.618) often used for in fashion design?",
+        "options": [
+          "Determining fabric yardage",
+          "Calculating garment pricing",
+          "Achieving aesthetically pleasing proportions",
+          "Measuring seam allowances"
+        ],
+        "correct": 2,
+        "explanation": "The golden ratio is a mathematical proportion believed to be inherently pleasing to the eye. Designers use it to create balanced and harmonious garment proportions, such as the placement of design elements or the length of a skirt relative to the torso."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which of the following is a key characteristic of 'sustainable fashion' practices regarding textile production?",
+        "options": [
+          "Using synthetic dyes for brighter colors",
+          "Prioritizing fast production cycles",
+          "Minimizing water consumption and pollution",
+          "Ignoring labor rights in developing countries"
+        ],
+        "correct": 3,
+        "explanation": "Sustainable fashion emphasizes environmentally responsible practices, including minimizing water usage, reducing pollution from dyeing and finishing processes, and promoting ethical labor standards."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which of the following fibers is known for its excellent drape, luxurious feel, and poor wrinkle resistance?",
+        "options": [
+          "Linen",
+          "Polyester",
+          "Silk",
+          "Cotton"
+        ],
+        "correct": 2,
+        "explanation": "Silk is prized for its beautiful drape and soft, luxurious texture. However, it is prone to wrinkling and requires careful handling."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which textile printing technique is MOST suitable for creating intricate, multi-colored designs on silk scarves with high color fastness?",
+        "options": [
+          "Block printing",
+          "Screen printing",
+          "Digital printing",
+          "Discharge printing"
+        ],
+        "correct": 2,
+        "explanation": "Digital printing offers high resolution, color accuracy, and excellent color fastness on silk, making it ideal for intricate designs. While other methods can be used, they often lack the precision and color range needed for complex silk scarf designs."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is 'color forecasting' and why is it important in the fashion industry?",
+        "options": [
+          "Predicting the weather to determine appropriate fabrics; unimportant.",
+          "Analyzing past sales data to replicate successful color palettes; important for minimizing risk.",
+          "Predicting future color trends based on social, cultural, and economic factors; important for influencing consumer preferences and design direction.",
+          "Randomly selecting colors to create unique and unpredictable collections; important for artistic expression."
+        ],
+        "correct": 2,
+        "explanation": "Color forecasting involves researching and predicting which colors will be popular in upcoming seasons. It's crucial for designers, manufacturers, and retailers to align their collections with consumer preferences and maximize sales."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "In fashion design, what does 'draping' refer to?",
+        "options": [
+          "Sewing seams together",
+          "Pressing finished garments",
+          "Manipulating fabric directly on a dress form to create a design",
+          "Creating digital renderings of designs"
+        ],
+        "correct": 2,
+        "explanation": "Draping is a technique where fabric is manipulated and pinned directly onto a dress form to create the shape and structure of a garment. It allows designers to visualize and refine their designs in three dimensions."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which type of weave is known for its durability, resistance to wrinkling, and distinctive diagonal rib pattern?",
+        "options": [
+          "Plain weave",
+          "Satin weave",
+          "Twill weave",
+          "Pile weave"
+        ],
+        "correct": 2,
+        "explanation": "Twill weave is characterized by its diagonal rib pattern, created by the weft yarn passing over two or more warp yarns. This construction makes it strong, durable, and relatively wrinkle-resistant."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the primary function of a 'dart' in garment construction?",
+        "options": [
+          "Adding decorative embellishment",
+          "Creating fullness and shaping the fabric to fit the body",
+          "Reinforcing seams",
+          "Creating a casing for elastic"
+        ],
+        "correct": 1,
+        "explanation": "Darts are wedge-shaped cutouts sewn together to shape flat fabric and mold it to the curves of the body, providing a tailored fit."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "In the context of pattern making, what is 'trueing' primarily used for?",
+        "options": [
+          "Adding seam allowances",
+          "Transferring pattern markings",
+          "Adjusting grainlines",
+          "Smoothing and refining pattern lines"
+        ],
+        "correct": 3,
+        "explanation": "Trueing refers to the process of smoothing and refining pattern lines to ensure they flow seamlessly and accurately reflect the intended design. It eliminates bumps and inconsistencies that can cause fitting issues."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the purpose of 'ease' in a garment pattern?",
+        "options": [
+          "Adding extra fabric for embellishments",
+          "Allowing for comfortable movement and fit",
+          "Reducing the overall fabric consumption",
+          "Creating a tighter, more form-fitting silhouette"
+        ],
+        "correct": 1,
+        "explanation": "Ease is the amount of extra fabric added to a garment pattern beyond the body measurements. It allows for comfortable movement, breathing, and prevents the garment from feeling restrictive."
+      }
+    ]
+  },
+  "fashion designing_hard_10_english": {
+    "topic": "fashion designing",
+    "difficulty": "hard",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "question": "Which of these textile finishing techniques would MOST effectively enhance the drape and fluidity of a silk chiffon fabric intended for an evening gown?",
+        "options": [
+          "Calendering",
+          "Weighting",
+          "Sizing",
+          "Mercerization"
+        ],
+        "correct": 1,
+        "explanation": "Weighting, traditionally using metallic salts, adds body and drape to silk. While controversial due to potential fabric degradation over time, it directly addresses the desired fluidity for chiffon."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which of these historical fashion movements MOST directly influenced the development of the 'Power Suit' in the 1980s?",
+        "options": [
+          "The Art Nouveau movement",
+          "The Flapper era of the 1920s",
+          "The Suffragette movement and the adoption of tailored menswear",
+          "The New Look of the 1950s"
+        ],
+        "correct": 2,
+        "explanation": "The Power Suit, characterized by strong shoulders and a tailored silhouette, draws heavily from the Suffragette movement's adoption of menswear as a symbol of empowerment and equality."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "In the context of sustainable fashion, what does 'cradle-to-cradle' design specifically aim to achieve?",
+        "options": [
+          "Minimizing water usage during textile production.",
+          "Creating products that can be fully recycled or composted at the end of their life cycle.",
+          "Reducing carbon emissions from transportation and manufacturing.",
+          "Ensuring fair labor practices throughout the supply chain."
+        ],
+        "correct": 1,
+        "explanation": "Cradle-to-cradle design focuses on creating products that are either fully recyclable into new products (technical nutrients) or safely biodegradable and compostable (biological nutrients), eliminating waste and creating a closed-loop system."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "In the context of haute couture, what is the primary distinguishing factor between a 'toile' and a 'muslin'?",
+        "options": [
+          "Toiles are always made from cotton, while muslin can be made from other fibers.",
+          "Toiles are constructed using the final pattern pieces, while muslin is used for initial draping and experimentation.",
+          "Toiles are fitted on a live model, while muslin is fitted on a dress form.",
+          "Toiles are made from inexpensive fabric, while muslin is made from the same fabric as the final garment."
+        ],
+        "correct": 1,
+        "explanation": "A toile is a prototype garment made from inexpensive fabric (often muslin, but not exclusively) using the final pattern pieces, allowing for fit adjustments and design refinement before cutting into the expensive fashion fabric. Muslin refers to the fabric itself, often used for initial draping."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the primary advantage of using CAD (Computer-Aided Design) software in fashion design?",
+        "options": [
+          "It eliminates the need for physical pattern making.",
+          "It allows for faster and more precise pattern creation, modification, and grading.",
+          "It guarantees a perfect fit for all body types.",
+          "It automatically generates trend forecasts."
+        ],
+        "correct": 1,
+        "explanation": "CAD software allows designers to create, modify, and grade patterns digitally, significantly speeding up the process and improving accuracy compared to traditional manual methods. It also facilitates easy sharing and collaboration."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the primary purpose of 'ease' in pattern making?",
+        "options": [
+          "To reduce the amount of fabric needed for a garment.",
+          "To create a more fitted and body-hugging silhouette.",
+          "To provide comfort and freedom of movement in a garment.",
+          "To simplify the sewing process."
+        ],
+        "correct": 2,
+        "explanation": "Ease is the amount of extra fabric added to a pattern beyond the body measurements to allow for comfort and movement. It's crucial for wearability and prevents the garment from being too tight."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "What is the key difference between 'draping' and 'flat pattern making' as methods of garment construction?",
+        "options": [
+          "Draping is used for simple garments, while flat pattern making is used for complex designs.",
+          "Draping involves manipulating fabric directly on a form, while flat pattern making involves creating patterns on a flat surface using measurements.",
+          "Draping is a faster method than flat pattern making.",
+          "Draping is only suitable for woven fabrics, while flat pattern making can be used for knit fabrics."
+        ],
+        "correct": 1,
+        "explanation": "Draping involves manipulating fabric directly on a dress form to create the desired shape and silhouette, while flat pattern making involves drafting patterns on a flat surface using measurements and calculations. Draping allows for a more organic and intuitive design process."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which dyeing process is best suited for creating a multi-colored, patterned effect on fabric by selectively blocking dye penetration?",
+        "options": [
+          "Tie-dye",
+          "Yarn dyeing",
+          "Piece dyeing",
+          "Solution dyeing"
+        ],
+        "correct": 0,
+        "explanation": "Tie-dye involves folding, twisting, pleating, or crumpling fabric and binding it with string or clamps, then applying dye. The binding prevents dye from penetrating certain areas, creating a pattern."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which of the following best describes the 'Bias Cut' technique's impact on fabric behavior?",
+        "options": [
+          "It increases the fabric's rigidity and structure.",
+          "It minimizes fabric stretch and prevents distortion.",
+          "It allows the fabric to drape and conform to the body's curves more effectively.",
+          "It makes the fabric more resistant to wrinkling."
+        ],
+        "correct": 3,
+        "explanation": "Cutting fabric on the bias (at a 45-degree angle to the grain) maximizes its stretch and drape, allowing it to contour to the body and create flowing silhouettes."
+      },
+      {
+        "type": "multiple_choice",
+        "question": "Which of the following best describes the function of a 'walking foot' attachment on a sewing machine?",
+        "options": [
+          "To create a decorative zigzag stitch.",
+          "To evenly feed multiple layers of fabric through the machine.",
+          "To automatically trim excess fabric after sewing.",
+          "To sew buttonholes."
+        ],
+        "correct": 1,
+        "explanation": "A walking foot, also known as an even-feed foot, helps to grip and move multiple layers of fabric evenly under the needle, preventing slippage and puckering, especially when sewing bulky or slippery materials."
+      }
+    ]
   }
 }
