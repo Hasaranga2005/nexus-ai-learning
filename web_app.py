@@ -1,9 +1,3 @@
-
-"""
-NEXUS ULTIMATE - The 1% Developer's Masterpiece
-ALL features added without breaking existing functionality
-"""
-
 from flask import Flask, render_template_string, request, jsonify, session
 import json
 import os
@@ -22,7 +16,6 @@ load_dotenv()
 app = Flask(__name__)
 app.secret_key = os.urandom(24)
 
-# ============ FOR RENDER DEPLOYMENT ============
 BASE_DIR = '/tmp' if os.environ.get('RENDER') else '.'
 MEMORY_FILE = os.path.join(BASE_DIR, "nexus_memory.json")
 USER_DATA_FILE = os.path.join(BASE_DIR, "nexus_user_data.json")
@@ -33,7 +26,6 @@ LEARNING_STATS_FILE = os.path.join(BASE_DIR, "nexus_learning_stats.json")
 TRANSLATION_CACHE_FILE = os.path.join(BASE_DIR, "translation_cache.json")
 QUIZ_CACHE_FILE = os.path.join(BASE_DIR, "quiz_cache.json")
 
-# ============ OPENROUTER SETUP (FREE FOREVER) ============
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
 if not OPENROUTER_API_KEY:
@@ -77,8 +69,6 @@ def save_cached_translation(text, target_language, translation):
         del cache[first_key]
     save_translation_cache(cache)
 
-# ============ HELPER FUNCTIONS ============
-# ============ DEVICE-BASED USER SEPARATION ============
 import hashlib
 
 def get_device_files(device_id):
@@ -92,7 +82,6 @@ def get_device_files(device_id):
         'user_data': os.path.join(BASE_DIR, f"nexus_user_data_{safe_id}.json")
     }
 
-# Global variable for current device (will be set per request)
 current_device_files = None
 
 def set_device_files(device_id):
@@ -119,11 +108,8 @@ def translate_single_text(text, target_language):
     
     lang_name = lang_map.get(target_language.lower(), 'Spanish')
     
-    # Check cache AFTER we know translation is good
-    # But first, let's bypass cache temporarily to debug
     cached = get_cached_translation(text, target_language)
     
-    # Script-specific instructions
     script_instruction = ""
     if target_language == 'sinhala':
         script_instruction = """CRITICAL: You MUST output in Sinhala script only.
@@ -156,14 +142,11 @@ RULES:
     
     translated_text = response.choices[0].message.content
     
-    # Validate translation - check if it contains proper script characters
     if target_language == 'sinhala':
-        # Check if contains Sinhala Unicode range (0D80-0DFF)
         import re
         sinhala_pattern = re.compile(r'[\u0D80-\u0DFF]')
         if not sinhala_pattern.search(translated_text):
             print(f"WARNING: Translation may be incorrect for Sinhala. Retrying...")
-            # Retry with stronger instruction
             response2 = client.chat.completions.create(
                 model=MODEL_NAME,
                 messages=[
@@ -175,7 +158,6 @@ RULES:
             )
             translated_text = response2.choices[0].message.content
     
-    # Save to cache only if it seems valid (has length > 10)
     if len(translated_text) > 10:
         save_cached_translation(text, target_language, translated_text)
     
@@ -190,12 +172,10 @@ def save_cached_quiz(topic, difficulty, count, language, quiz):
     cache = load_json(QUIZ_CACHE_FILE, {})
     key = f"{topic}_{difficulty}_{count}_{language}"
     cache[key] = quiz
-    # Keep only last 100 quizzes
     if len(cache) > 100:
         first_key = list(cache.keys())[0]
         del cache[first_key]
     save_json(QUIZ_CACHE_FILE, cache)
-# ============ DATA MANAGEMENT FUNCTIONS ============
 def load_json(file, default={}):
     if os.path.exists(file):
         with open(file, 'r') as f:
@@ -264,7 +244,6 @@ def save_learning_stats(data):
     files = get_current_device_files()
     save_json(files['learning_stats'], data)
 
-# ============ SPACED REPETITION ENGINE ============
 def update_spaced_repetition(topic, difficulty):
     flashcards = load_flashcards()
     key = f"{topic}_{difficulty}"
@@ -281,7 +260,6 @@ def update_spaced_repetition(topic, difficulty):
             'last_reviewed': today
         }
     else:
-        # SM-2 Algorithm simplified
         flashcards[key]['repetition'] += 1
         flashcards[key]['last_reviewed'] = today
         if flashcards[key]['repetition'] == 1:
@@ -305,7 +283,6 @@ def get_due_reviews():
             due.append(card)
     return due
 
-# ============ ANALYTICS ENGINE ============
 def update_learning_stats(topic):
     stats = load_learning_stats()
     today = datetime.now().strftime('%Y-%m-%d')
@@ -320,7 +297,6 @@ def update_learning_stats(topic):
     
     save_learning_stats(stats)
     
-    # Update user streak
     user_data = load_user_data()
     last_active = user_data.get('last_active')
     today_date = datetime.now().date()
@@ -342,7 +318,6 @@ def get_learning_analytics():
     user_data = load_user_data()
     memory = load_memory()
     
-    # Top topics
     topic_counts = {}
     for key in memory.keys():
         clean_topic = key.split('_')[0]
@@ -350,7 +325,6 @@ def get_learning_analytics():
     
     top_topics = sorted(topic_counts.items(), key=lambda x: x[1], reverse=True)[:5]
     
-    # Last 7 days activity
     last_7_days = []
     for i in range(6, -1, -1):
         date = (datetime.now() - timedelta(days=i)).strftime('%Y-%m-%d')
@@ -367,7 +341,6 @@ def get_learning_analytics():
         'total_learning_time': stats.get('total_learning_time', 0)
     }
 
-# ============ HTML TEMPLATE - ULTIMATE EDITION ============
 HTML = """
 <!DOCTYPE html>
 <html lang="en">
@@ -876,7 +849,6 @@ HTML = """
         localStorage.setItem('nexus_device_id', deviceId);
     }
     
-    // Set device on server immediately
     fetch('/api/set_device', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -977,7 +949,6 @@ HTML = """
                 </div>
             </div>
             
-            <!-- Flashcards Tab - COMPLETE VERSION -->
 <div id="flashcardsTab" class="tab-content">
     <div style="padding: 2rem;">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
@@ -998,7 +969,6 @@ HTML = """
     </div>
 </div>
             
-            <!-- Quiz Tab - ULTIMATE VERSION -->
 <div id="quizTab" class="tab-content">
     <div style="padding: 2rem;">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 1.5rem;">
@@ -1006,7 +976,6 @@ HTML = """
             <button class="action-btn" onclick="showQuizHistory()"><i class="fas fa-history"></i> History</button>
         </div>
         
-        <!-- Quiz Settings -->
 <div style="background: rgba(99,102,241,0.1); border-radius: 1rem; padding: 1.5rem; margin-bottom: 1.5rem;">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
         <div>
@@ -1036,7 +1005,6 @@ HTML = """
             </select>
         </div>
         
-        <!-- 🌐 ADD LANGUAGE SELECTOR HERE -->
         <div>
             <label style="display: block; margin-bottom: 0.5rem; font-size: 0.8rem;">🌐 Language</label>
             <select id="quizLanguage" style="width: 100%; padding: 0.6rem;">
@@ -1069,7 +1037,6 @@ HTML = """
     </button>
 </div>
         
-        <!-- Quiz Active Area -->
         <div id="quizActiveArea" style="display: none;">
             <div style="margin-bottom: 1rem;">
                 <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
@@ -1082,7 +1049,6 @@ HTML = """
                 </div>
             </div>
             
-            <!-- NEW: Action Buttons for Quiz -->
             <div style="display: flex; gap: 0.5rem; justify-content: flex-end; margin-bottom: 1rem; flex-wrap: wrap;">
                 <button class="action-btn" onclick="regenerateQuiz()" style="background: #f59e0b; color: white;">
                     <i class="fas fa-sync-alt"></i> New Questions
@@ -1102,7 +1068,6 @@ HTML = """
             </div>
         </div>
         
-        <!-- Quiz Results Area -->
         <div id="quizResultsArea" style="display: none; text-align: center;">
             <div id="confettiCanvas" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1000;"></div>
             <div style="background: var(--input-bg); border-radius: 1rem; padding: 2rem;">
@@ -1111,7 +1076,6 @@ HTML = """
                 <p id="quizPercentage"></p>
                 <div id="quizFeedbackMessage" style="margin: 1rem 0;"></div>
                 
-                <!-- NEW: Translate Results Section -->
                 <div style="margin: 1rem 0; padding: 1rem; background: rgba(99,102,241,0.1); border-radius: 1rem;">
                     <div style="display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap;">
                         <select id="resultLanguageSelect" style="padding: 0.5rem; border-radius: 0.5rem; background: var(--input-bg); border: 1px solid var(--border); color: var(--text-primary);">
@@ -1140,7 +1104,6 @@ HTML = """
             </div>
         </div>
         
-        <!-- Quiz History Area -->
         <div id="quizHistoryArea" style="display: none;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
                 <h4><i class="fas fa-history"></i> Quiz History</h4>
@@ -1152,12 +1115,10 @@ HTML = """
     </div>
 </div>
             
-            <!-- Analytics Tab - COMPLETE VERSION -->
 <div id="analyticsTab" class="tab-content">
     <div style="padding: 2rem;">
         <h3 style="margin-bottom: 1.5rem;"><i class="fas fa-chart-line"></i> Your Learning Analytics</h3>
         
-        <!-- Stats Cards -->
         <div class="stats-grid" style="margin-bottom: 2rem;">
             <div class="stat-tile">
                 <div class="stat-value" id="analyticsTopics">0</div>
@@ -1177,7 +1138,6 @@ HTML = """
             </div>
         </div>
         
-        <!-- Activity Chart -->
         <div style="background: rgba(99,102,241,0.1); border-radius: 1rem; padding: 1.5rem; margin-bottom: 1.5rem;">
             <h4 style="margin-bottom: 1rem;"><i class="fas fa-calendar-alt"></i> Last 7 Days Activity</h4>
             <div class="chart-container">
@@ -1185,7 +1145,6 @@ HTML = """
             </div>
         </div>
         
-        <!-- Top Topics Section -->
         <div style="background: rgba(99,102,241,0.1); border-radius: 1rem; padding: 1.5rem;">
             <h4 style="margin-bottom: 1rem;"><i class="fas fa-fire"></i> Your Most Studied Topics</h4>
             <div id="topTopicsList" style="display: flex; flex-direction: column; gap: 0.8rem;">
@@ -1193,14 +1152,12 @@ HTML = """
             </div>
         </div>
         
-        <!-- Learning Summary -->
         <div style="margin-top: 1.5rem; padding: 1rem; background: rgba(16,185,129,0.1); border-radius: 1rem; text-align: center;">
             <p id="learningSummary" style="font-size: 0.9rem;"></p>
         </div>
     </div>
 </div>
             
-            <!-- Bookmarks Tab - COMPLETE VERSION -->
 <div id="bookmarksTab" class="tab-content">
     <div style="padding: 2rem;">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 1.5rem;">
@@ -1234,7 +1191,6 @@ HTML = """
     let allFlashcardsData = [];
     
 
-    // Tab switching
     function showTab(tab) {
         document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
         if(tab === 'learn') document.getElementById('learnTab').classList.add('active');
@@ -1356,7 +1312,6 @@ HTML = """
         alert(data.message);
     }
     
-    // ============ FLASHCARD FUNCTIONS (SINGLE VERSION) ============
     
     async function loadFlashcards() {
         let res = await fetch('/get_flashcards');
@@ -1486,10 +1441,8 @@ return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').r
         let card = allFlashcardsData.find(c => c.topic === topic);
         if (!card) return;
         
-        // Find the button that was clicked
         let btn = event.currentTarget;
         
-        // If currently playing this topic, stop it
         if (currentPlayingTopic === topic) {
             window.speechSynthesis.cancel();
             currentPlayingTopic = null;
@@ -1499,10 +1452,8 @@ return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').r
             return;
         }
         
-        // Stop any ongoing speech
         window.speechSynthesis.cancel();
         
-        // Create new utterance
         let utterance = new SpeechSynthesisUtterance(card.first_explanation);
         utterance.rate = 0.85;
         utterance.onend = function() {
@@ -1519,11 +1470,9 @@ return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').r
             btn.style.color = '';
         };
         
-        // Start speaking
         window.speechSynthesis.speak(utterance);
         currentPlayingTopic = topic;
         
-        // Update button
         btn.innerHTML = '<i class="fas fa-stop"></i> Stop';
         btn.style.background = '#ef4444';
         btn.style.color = 'white';
@@ -1562,7 +1511,6 @@ return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').r
         body: JSON.stringify({ topic: topic, rating: rating })
     });
     let data = await res.json();
-    // Update the local data
     let card = allFlashcardsData.find(c => c.topic === topic);
     if (card) {
         card.review_count += 1;
@@ -1588,8 +1536,7 @@ return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').r
             allFlashcardsData = allFlashcardsData.filter(c => c.topic !== topic);
             renderFlashcards(allFlashcardsData);        }
     }
-    
-    // ============ ADVANCED QUIZ SYSTEM ============
+
 
 let currentAdvancedQuiz = null;
 let currentQuestionIndex = 0;
@@ -1638,7 +1585,6 @@ async function startAdvancedQuiz() {
             })
         });
         
-        // Check if response is OK
         if (!res.ok) {
             const errorText = await res.text();
             console.error('Server error:', errorText);
@@ -1647,7 +1593,6 @@ async function startAdvancedQuiz() {
         
         currentAdvancedQuiz = await res.json();
         
-        // Validate the response
         if (!currentAdvancedQuiz || !currentAdvancedQuiz.questions || !Array.isArray(currentAdvancedQuiz.questions)) {
             console.error('Invalid quiz response:', currentAdvancedQuiz);
             throw new Error('Quiz generation returned invalid data. Please try again.');
@@ -1683,26 +1628,20 @@ function renderQuestion() {
     let q = currentAdvancedQuiz.questions[currentQuestionIndex];
     let timerSetting = parseInt(document.getElementById('quizTimer').value);
     
-    // Update counter
     document.getElementById('quizQuestionCounter').innerHTML = `Question ${currentQuestionIndex + 1} / ${currentAdvancedQuiz.questions.length}`;
     
-    // Update progress bar
     let progress = ((currentQuestionIndex) / currentAdvancedQuiz.questions.length) * 100;
     document.getElementById('quizProgressBar').style.width = progress + '%';
     
-    // Update score display
     let currentScore = quizAnswers.filter(a => a && a.isCorrect).length;
     document.getElementById('quizScoreDisplay').innerHTML = `⭐ Score: ${currentScore}`;
     
-    // Debug: Check if options exist
     console.log("Question:", q);
     console.log("Options:", q.options);
     console.log("Explanation:", q.explanation);
     
-    // Render question
     let html = `<h3 style="margin-bottom: 1.5rem; font-size: 1.2rem;">${escapeHtml(q.question)}</h3>`;
     
-    // Check if options exist and is an array
     if (q.options && Array.isArray(q.options) && q.options.length > 0) {
         html += `<div style="display: flex; flex-direction: column; gap: 0.8rem;">`;
         q.options.forEach((opt, idx) => {
@@ -1710,7 +1649,6 @@ function renderQuestion() {
             let isSelected = quizAnswers[currentQuestionIndex] && quizAnswers[currentQuestionIndex].selected === idx;
             let isAnswered = quizAnswers[currentQuestionIndex] !== null;
             
-            // Determine if this option is correct (for showing after answer)
             let isCorrectOption = false;
             if (isAnswered) {
                 if (typeof q.correct === 'number') {
@@ -1736,17 +1674,14 @@ function renderQuestion() {
         html += `</div>`;
     }
     
-    // Show explanation if answered - FIXED to always show explanation
     if (quizAnswers[currentQuestionIndex]) {
         let isCorrect = quizAnswers[currentQuestionIndex].isCorrect;
         let explanationText = q.explanation;
         
-        // If no explanation provided, generate a default one
         if (!explanationText || explanationText === '') {
             if (isCorrect) {
                 explanationText = "Correct! Well done.";
             } else {
-                // Find the correct answer text
                 let correctAnswerText = "";
                 if (typeof q.correct === 'number' && q.options && q.options[q.correct]) {
                     correctAnswerText = q.options[q.correct];
@@ -1767,7 +1702,6 @@ function renderQuestion() {
     
     document.getElementById('quizQuestionContainer').innerHTML = html;
     
-    // Start timer if not answered and timer is set
     if (timerSetting > 0 && !quizAnswers[currentQuestionIndex]) {
         startQuizTimer(timerSetting);
     } else if (timerSetting === 0 || quizAnswers[currentQuestionIndex]) {
@@ -1815,7 +1749,6 @@ function submitAnswer(answerIndex) {
     
     let q = currentAdvancedQuiz.questions[currentQuestionIndex];
     
-    // Handle both number and string correct answers
     let isCorrect = false;
     if (typeof q.correct === 'number') {
         isCorrect = (answerIndex === q.correct);
@@ -1832,11 +1765,9 @@ function submitAnswer(answerIndex) {
         explanation: q.explanation || (isCorrect ? "Correct!" : "Incorrect.")
     };
     
-    // Update score display
     let currentScore = quizAnswers.filter(a => a && a.isCorrect).length;
     document.getElementById('quizScoreDisplay').innerHTML = `⭐ Score: ${currentScore}`;
     
-    // Re-render to show feedback
     renderQuestion();
     updateQuizDisplay();
 }
@@ -1916,7 +1847,6 @@ async function finishQuiz() {
     
     document.getElementById('quizFeedbackMessage').innerHTML = `${emoji} ${message}`;
     
-    // Save result
     try {
         await fetch('/save_quiz_result', {
             method: 'POST',
@@ -2010,7 +1940,6 @@ function shareQuizResults() {
     window.open(`https://twitter.com/intent/tweet?text=${text}`);
 }
 
-// Add confetti animation CSS if not exists
 if (!document.querySelector('#confetti-style')) {
     const confettiStyle = document.createElement('style');
     confettiStyle.id = 'confetti-style';
@@ -2026,7 +1955,6 @@ if (!document.querySelector('#confetti-style')) {
     `;
     document.head.appendChild(confettiStyle);
 }
-    // ============ QUIZ TRANSLATION & REGENERATION ============
 
 let currentQuizLanguage = 'english';
 let originalQuizData = null;
@@ -2041,7 +1969,6 @@ async function regenerateQuiz() {
     let questionCount = currentAdvancedQuiz.questions.length;
     let language = currentQuizLanguage || 'english';
     
-    // Show loading
     document.getElementById('quizQuestionContainer').innerHTML = '<div class="loading-screen"><div class="spinner"></div><p>🔄 Generating new questions...</p></div>';
     
     try {
@@ -2057,7 +1984,6 @@ async function regenerateQuiz() {
         });
         currentAdvancedQuiz = await res.json();
         
-        // Shuffle questions for variety
         currentAdvancedQuiz.questions = shuffleArray(currentAdvancedQuiz.questions);
         
         currentQuestionIndex = 0;
@@ -2075,7 +2001,6 @@ async function regenerateQuiz() {
     }
 }
 
-// Add shuffle function
 function shuffleArray(array) {
     for (let i = array.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
@@ -2090,11 +2015,9 @@ async function translateCurrentQuiz() {
     let targetLanguage = prompt('Enter target language (e.g., Spanish, French, Tamil, Sinhala):', 'Spanish');
     if (!targetLanguage) return;
     
-    // Show loading on all questions
     document.getElementById('quizQuestionContainer').innerHTML = '<div class="loading-screen"><div class="spinner"></div><p>🌐 Translating quiz to ' + targetLanguage + '...</p></div>';
     
     try {
-        // Translate entire quiz
         let res = await fetch('/translate_quiz', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
@@ -2108,10 +2031,8 @@ async function translateCurrentQuiz() {
         currentAdvancedQuiz = translatedQuiz;
         currentQuizLanguage = targetLanguage.toLowerCase();
         
-        // Re-render current question
         renderQuestion();
         
-        // Show success message
         let msg = document.createElement('div');
         msg.style.cssText = 'position: fixed; top: 20px; right: 20px; background: #10b981; color: white; padding: 1rem; border-radius: 0.5rem; z-index: 1000; animation: fadeOut 3s forwards;';
         msg.innerHTML = `<i class="fas fa-check"></i> Quiz translated to ${targetLanguage}!`;
@@ -2165,7 +2086,6 @@ async function translateQuizResults() {
     }
 }
 
-// Add fadeOut animation
 const fadeStyle = document.createElement('style');
 fadeStyle.textContent = `
     @keyframes fadeOut {
@@ -2175,21 +2095,17 @@ fadeStyle.textContent = `
     }
 `;
 document.head.appendChild(fadeStyle);
-
-    // ============ ANALYTICS FUNCTIONS ============
     
     async function loadAnalytics() {
     try {
         let res = await fetch('/analytics'); 
         let data = await res.json();
         
-        // Update stats
         document.getElementById('analyticsTopics').innerText = data.total_topics || 0;
         document.getElementById('analyticsStreak').innerText = data.streak || 0;
         document.getElementById('analyticsTotalQuestions').innerText = data.total_questions || 0;
         document.getElementById('analyticsAccuracy').innerText = Math.round(data.accuracy || 0) + '%';
         
-        // Destroy existing chart if it exists
         let chartCanvas = document.getElementById('activityChart');
         if (window.activityChartInstance) {
             window.activityChartInstance.destroy();
@@ -2223,7 +2139,6 @@ document.head.appendChild(fadeStyle);
             }
         });
         
-        // Top Topics List
         let topicsHtml = '';
         if (data.top_topics && data.top_topics.length > 0) {
             data.top_topics.forEach((t, index) => {
@@ -2243,7 +2158,6 @@ document.head.appendChild(fadeStyle);
         }
         document.getElementById('topTopicsList').innerHTML = topicsHtml;
         
-        // Learning Summary
         let summary = '';
         if (data.total_topics > 0) {
             summary = `🎉 You've learned ${data.total_topics} topics! ${data.streak > 0 ? `You're on a ${data.streak}-day learning streak! Keep going! 🔥` : 'Start your learning journey today! 🚀'}`;
@@ -2260,10 +2174,6 @@ document.head.appendChild(fadeStyle);
         document.getElementById('analyticsAccuracy').innerText = '0%';
     }
 }
-    
-    // ============ BOOKMARK FUNCTIONS ============
-    
-    // ============ BOOKMARK FUNCTIONS ============
 
 async function loadBookmarks() {
     let res = await fetch('/get_bookmarks'); 
@@ -2365,7 +2275,6 @@ function showToast(message, color) {
     document.body.appendChild(toast);
     setTimeout(() => toast.remove(), 3000);
 }
-    // ============ UTILITY FUNCTIONS ============
     
     function copyAll() { 
         if(currentData) navigator.clipboard.writeText(`${currentData.explanation}\n\n${currentData.analogy}\n\n${currentData.questions}`); 
@@ -2385,14 +2294,11 @@ function showToast(message, color) {
     
     function exportAllData() { window.open('/export_all_data'); }
     
-    // Initialize
     fetchStats();
 </script>
 </body>
 </html>
 """
-
-# ============ FLASK ROUTES ============
 @app.route('/')
 def index():
     return render_template_string(HTML)
@@ -2492,8 +2398,6 @@ def translate():
     )
     return jsonify({'translated_text': response.choices[0].message.content})
 
-# ============ UPDATED FLASHCARD FUNCTIONS ============
-
 @app.route('/add_flashcard', methods=['POST'])
 def add_flashcard():
     """Add a topic to flashcards (ONLY when user clicks the button)"""
@@ -2514,7 +2418,6 @@ def add_flashcard():
             'interval': 1
         }
     
-    # Add explanation if not already there
     existing_explanations = [e.get('explanation', '') for e in flashcards[topic]['explanations']]
     if explanation and explanation not in existing_explanations:
         flashcards[topic]['explanations'].append({
@@ -2553,7 +2456,6 @@ def get_flashcards():
             due_cards.append(card_info)
         all_cards.append(card_info)
     
-    # Sort due cards by oldest review first
     due_cards.sort(key=lambda x: x.get('next_review', ''))
     
     return jsonify({
@@ -2568,7 +2470,7 @@ def rate_flashcard():
     """Update spaced repetition based on user rating (easy/hard)"""
     data = request.json
     topic = data.get('topic', '')
-    rating = data.get('rating', 'easy')  # 'easy' or 'hard'
+    rating = data.get('rating', 'easy') 
     
     flashcards = load_flashcards()
     
@@ -2577,11 +2479,9 @@ def rate_flashcard():
         current_interval = card.get('interval', 1)
         
         if rating == 'easy':
-            # SM-2: Increase interval
-            new_interval = min(current_interval * 2, 365)  # Max 1 year
+            new_interval = min(current_interval * 2, 365) 
             card['easiness_factor'] = min(card.get('easiness_factor', 2.5) + 0.1, 3.0)
         else:
-            # Hard: Decrease interval
             new_interval = max(1, current_interval // 2)
             card['easiness_factor'] = max(card.get('easiness_factor', 2.5) - 0.2, 1.3)
         
@@ -2640,7 +2540,6 @@ def analytics():
     stats = get_learning_analytics()
     quizzes = load_quizzes()
     
-    # Calculate quiz statistics
     total_questions = 0
     total_correct = 0
     for quiz in quizzes.get('history', []):
@@ -2738,8 +2637,6 @@ def export_flashcards():
         'Content-Disposition': 'attachment; filename=nexus_flashcards.csv'
     }
 
-# ============ QUIZ SYSTEM ROUTES ============
-
 @app.route('/generate_advanced_quiz', methods=['POST'])
 def generate_advanced_quiz():
     import json as jsonlib
@@ -2764,7 +2661,6 @@ def generate_advanced_quiz():
         question_count = min(data.get('question_count', 5), 20)
         target_language = data.get('language', 'english')
         
-        # CHECK CACHE FIRST
         cached_quiz = get_cached_quiz(topic, difficulty, question_count, target_language)
         if cached_quiz:
             if 'questions' in cached_quiz:
@@ -2784,7 +2680,6 @@ def generate_advanced_quiz():
         if not topic or topic == 'random':
             topic = 'General Knowledge'
         
-        # Language mapping
         lang_map = {
             'english': 'English', 'spanish': 'Spanish', 'french': 'French', 'german': 'German',
             'mandarin': 'Mandarin Chinese', 'japanese': 'Japanese', 'korean': 'Korean',
@@ -2792,8 +2687,6 @@ def generate_advanced_quiz():
         }
         target_lang_name = lang_map.get(target_language, 'English')
         
-        # For non-English, ALWAYS generate in English first, then translate
-        # This ensures high quality questions
         use_direct_generation = (target_language == 'english')
         
         difficulty_instructions = {
@@ -2802,7 +2695,6 @@ def generate_advanced_quiz():
             'hard': 'Create challenging questions testing deep understanding and nuances.'
         }
         
-        # Generate in English (always high quality)
         if use_direct_generation:
             system_prompt = f"""You are an expert quiz creator. Create a HIGH-QUALITY {question_count}-question quiz about "{topic}".
 
@@ -2869,7 +2761,6 @@ Return format: {{"topic": "{topic}", "difficulty": "{difficulty}", "questions": 
         
         english_quiz = jsonlib.loads(quiz_text)
         
-        # Validate questions
         if 'questions' not in english_quiz:
             english_quiz['questions'] = []
         
@@ -2896,12 +2787,10 @@ Return format: {{"topic": "{topic}", "difficulty": "{difficulty}", "questions": 
         
         random.shuffle(english_quiz['questions'])
         
-        # If English, return directly
         if target_language == 'english':
             save_cached_quiz(topic, difficulty, question_count, target_language, english_quiz)
             return jsonify(english_quiz)
         
-        # TRANSLATE to target language with STRONG instructions
         translated_quiz = {
             "topic": topic,
             "difficulty": difficulty,
@@ -2909,7 +2798,6 @@ Return format: {{"topic": "{topic}", "difficulty": "{difficulty}", "questions": 
             "questions": []
         }
         
-        # Get proper script name for instruction
         script_instruction = ""
         if target_language == 'sinhala':
             script_instruction = "Use Sinhala script (සිංහල). Do NOT use English or Tamil characters."
@@ -2917,7 +2805,6 @@ Return format: {{"topic": "{topic}", "difficulty": "{difficulty}", "questions": 
             script_instruction = "Use Tamil script (தமிழ்). Do NOT use English or Sinhala characters."
         
         for q in english_quiz['questions']:
-            # Translate question with STRONG instruction
             trans_response = make_api_call([
                 {"role": "system", "content": f"""You are a professional translator. Translate the following text to {target_lang_name}.
 
@@ -2936,7 +2823,6 @@ Return ONLY the translated text, nothing else."""},
                 "explanation": ""
             }
             
-            # Translate each option
             for opt in q.get('options', []):
                 trans_response = make_api_call([
                     {"role": "system", "content": f"Translate to {target_lang_name}. Use ONLY {target_lang_name}. Return ONLY translation."},
@@ -2944,7 +2830,6 @@ Return ONLY the translated text, nothing else."""},
                 ], temp=0.2, max_tok=200)
                 translated_q['options'].append(trans_response.choices[0].message.content.strip())
             
-            # Translate explanation
             if q.get('explanation'):
                 trans_response = make_api_call([
                     {"role": "system", "content": f"Translate to {target_lang_name}. Use ONLY {target_lang_name}. Return ONLY translation."},
@@ -2996,10 +2881,8 @@ def save_quiz_result():
         'timestamp': datetime.now().isoformat()
     })
     
-    # Keep only last 50 quizzes
     quizzes['history'] = quizzes['history'][-50:]
     
-    # Update stats
     quizzes['stats']['total_questions_answered'] = quizzes['stats'].get('total_questions_answered', 0) + data.get('total', 0)
     quizzes['stats']['total_correct'] = quizzes['stats'].get('total_correct', 0) + data.get('score', 0)
     if quizzes['stats']['total_questions_answered'] > 0:
@@ -3038,7 +2921,6 @@ def translate_quiz_fast():
     
     lang_name = lang_map.get(target_language.lower(), 'Spanish')
     
-    # Build a single text containing ALL content to translate
     all_content = []
     for i, q in enumerate(quiz.get('questions', [])):
         all_content.append(f"QUESTION_{i}: {q['question']}")
@@ -3068,7 +2950,6 @@ def translate_quiz_fast():
     
     translated_text = response.choices[0].message.content
     
-    # Parse the translated content back into quiz structure
     translated_quiz = quiz.copy()
     translated_quiz['questions'] = []
     
@@ -3100,7 +2981,6 @@ def translate_quiz_fast():
             if len(parts) == 2:
                 current_explanation = parts[1].strip()
     
-    # Add the last question
     if current_question is not None:
         translated_quiz['questions'].append({
             'type': 'multiple_choice',
@@ -3190,7 +3070,7 @@ def remove_bookmark():
     return jsonify({'error': 'Collection not found'}), 404
 if __name__ == '__main__':
     print("\n" + "="*70)
-    print("🌟 NEXUS ULTIMATE - The 1% Developer's Masterpiece")
+    print("NEXUS ULTIMATE")
     print("="*70)
     print("\n✅ Server: http://127.0.0.1:5005")
     print("\n🎯 ALL 11 FEATURES IMPLEMENTED:")
